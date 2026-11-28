@@ -1,0 +1,1002 @@
+country_name_short,country_de,region,region_de,y_pos,cabinet_name,pm_party_short,start_date,end_date,gov_type,cabinet_seats,total_seats,seat_pct,wiki_url
+LTU,Litauen,Ost,Mittel-/Osteuropa,1,Prunskiene,TS-LK,1990-03-17,1991-01-10,majority,106,135,78.5,NA
+LTU,Litauen,Ost,Mittel-/Osteuropa,1,Simenas,TS-LK,1991-01-10,1991-01-13,majority,106,135,78.5,NA
+LTU,Litauen,Ost,Mittel-/Osteuropa,1,Vagnorius I,TS-LK,1991-01-13,1992-07-21,minority,60,135,44.4,https://en.wikipedia.org/wiki/Vagnorius_Cabinet_I
+LTU,Litauen,Ost,Mittel-/Osteuropa,1,Abisala,TS-LK,1992-07-21,1992-12-02,minority,60,135,44.4,NA
+LTU,Litauen,Ost,Mittel-/Osteuropa,1,Lubys,LDDP,1992-12-02,1993-03-10,caretaker,73,141,51.8,NA
+LTU,Litauen,Ost,Mittel-/Osteuropa,1,Slezevicius,LDDP,1993-03-10,1996-02-15,majority,73,141,51.8,NA
+LTU,Litauen,Ost,Mittel-/Osteuropa,1,Stankevicius,LDDP,1996-02-15,1996-12-10,majority,73,141,51.8,NA
+LTU,Litauen,Ost,Mittel-/Osteuropa,1,Vagnorius II,TS-LK,1996-12-10,1998-03-10,majority,100,141,70.9,NA
+LTU,Litauen,Ost,Mittel-/Osteuropa,1,Vagnorius III,TS-LK,1998-03-10,1999-05-18,majority,100,141,70.9,NA
+LTU,Litauen,Ost,Mittel-/Osteuropa,1,Paksas I,TS-LK,1999-05-18,1999-10-29,majority,100,141,70.9,NA
+LTU,Litauen,Ost,Mittel-/Osteuropa,1,Kubilius I,TS-LK,1999-10-29,2000-10-26,majority,100,141,70.9,NA
+LTU,Litauen,Ost,Mittel-/Osteuropa,1,Paksas II,LiCS,2000-10-26,2001-07-12,minority,63,141,44.7,https://en.wikipedia.org/wiki/Paksas_Cabinet_I
+LTU,Litauen,Ost,Mittel-/Osteuropa,1,Brazauskas I,LSDP,2001-07-12,2003-03-04,majority,74,141,52.5,NA
+LTU,Litauen,Ost,Mittel-/Osteuropa,1,Brazauskas II,LSDP,2003-03-04,2004-07-13,majority,74,141,52.5,NA
+LTU,Litauen,Ost,Mittel-/Osteuropa,1,Brazauskas III,LSDP,2004-07-13,2004-12-14,majority,74,141,52.5,NA
+LTU,Litauen,Ost,Mittel-/Osteuropa,1,Brazauskas IV,LSDP,2004-12-14,2006-04-11,majority,80,141,56.7,NA
+LTU,Litauen,Ost,Mittel-/Osteuropa,1,Brazauskas V,LSDP,2006-04-11,2006-07-04,minority,69,141,48.9,https://en.wikipedia.org/wiki/Brazauskas_Cabinet_I
+LTU,Litauen,Ost,Mittel-/Osteuropa,1,Kirkilas I,LSDP,2006-07-04,2008-11-27,minority,55,141,39,https://en.wikipedia.org/wiki/Kirkilas_Cabinet
+LTU,Litauen,Ost,Mittel-/Osteuropa,1,Kubilius II,TS-LK,2008-11-27,2009-07-16,majority,80,141,56.7,NA
+LTU,Litauen,Ost,Mittel-/Osteuropa,1,Kubilius III,TS-LK,2009-07-16,2010-09-21,majority,80,141,56.7,NA
+LTU,Litauen,Ost,Mittel-/Osteuropa,1,Kubilius IV,TS-LK,2010-09-21,2012-12-13,majority,79,141,56,NA
+LTU,Litauen,Ost,Mittel-/Osteuropa,1,Butkevicius I,LSDP,2012-12-13,2014-07-15,majority,87,141,61.7,NA
+LTU,Litauen,Ost,Mittel-/Osteuropa,1,Butkevicius II,LSDP,2014-07-15,2016-11-22,majority,87,141,61.7,NA
+LTU,Litauen,Ost,Mittel-/Osteuropa,1,Skvernelis I,LVLS,2016-11-22,2017-10-19,majority,71,141,50.4,NA
+LTU,Litauen,Ost,Mittel-/Osteuropa,1,Skvernelis II,LVLS,2017-10-19,2019-07-23,minority,66,141,46.8,https://en.wikipedia.org/wiki/Skvernelis_Cabinet
+LTU,Litauen,Ost,Mittel-/Osteuropa,1,Skvernelis III,LVLS,2019-07-23,2020-11-24,majority,82,141,58.2,NA
+LTU,Litauen,Ost,Mittel-/Osteuropa,1,Simonyte,TS-LK,2020-11-24,2025-01-01,majority,74,141,52.5,NA
+LTU,Litauen,Ost,Mittel-/Osteuropa,1,Rugienė,LSDP+Nemunas+LVŽS,2025-01-01,2026-01-01,majority,82,141,58.2,NA
+LTU,Litauen,Ost,Mittel-/Osteuropa,1,Sinkevičius,LSDP+Demokratai+LVŽS-KŠS,2026-01-01,2027-01-01,majority,75,141,53.2,NA
+LVA,Lettland,Ost,Mittel-/Osteuropa,2,Godmanis I,LTF,1990-05-07,1993-08-07,majority,131,201,65.2,NA
+LVA,Lettland,Ost,Mittel-/Osteuropa,2,Birkavs,LC,1993-08-07,1994-09-15,minority,48,100,48,https://en.wikipedia.org/wiki/Birkavs_cabinet
+LVA,Lettland,Ost,Mittel-/Osteuropa,2,Gailis,LC,1994-09-15,1995-12-21,minority,41,100,41,https://en.wikipedia.org/wiki/Gailis_cabinet
+LVA,Lettland,Ost,Mittel-/Osteuropa,2,Skele I,none,1995-12-21,1997-02-13,majority,73,100,73,NA
+LVA,Lettland,Ost,Mittel-/Osteuropa,2,Skele II,none,1997-02-13,1997-08-07,majority,65,100,65,NA
+LVA,Lettland,Ost,Mittel-/Osteuropa,2,Krasts I,NA/TB/LNNK,1997-08-07,1998-04-08,majority,61,100,61,NA
+LVA,Lettland,Ost,Mittel-/Osteuropa,2,Krasts II,NA/TB/LNNK,1998-04-08,1998-11-26,minority,43,100,43,https://en.wikipedia.org/wiki/Krasts_cabinet
+LVA,Lettland,Ost,Mittel-/Osteuropa,2,Kristopans I,LC,1998-11-26,1999-02-04,minority,46,100,46,NA
+LVA,Lettland,Ost,Mittel-/Osteuropa,2,Kristopans II,LC,1999-02-04,1999-07-16,minority,46,100,46,https://en.wikipedia.org/wiki/Kri%C5%A1topans_cabinet
+LVA,Lettland,Ost,Mittel-/Osteuropa,2,Skele III,TP,1999-07-16,2000-05-04,majority,62,100,62,NA
+LVA,Lettland,Ost,Mittel-/Osteuropa,2,Berzins,LC,2000-05-04,2002-11-07,majority,70,100,70,NA
+LVA,Lettland,Ost,Mittel-/Osteuropa,2,Repse,JL,2002-11-07,2004-03-09,majority,55,100,55,NA
+LVA,Lettland,Ost,Mittel-/Osteuropa,2,Emsis,ZZS,2004-03-09,2004-12-02,minority,42,100,42,https://en.wikipedia.org/wiki/Indulis_Emsis
+LVA,Lettland,Ost,Mittel-/Osteuropa,2,Kalvitis I,TP,2004-12-02,2006-04-08,majority,68,100,68,NA
+LVA,Lettland,Ost,Mittel-/Osteuropa,2,Kalvitis II,TP,2006-04-08,2006-11-07,minority,42,100,42,https://en.wikipedia.org/wiki/First_Kalv%C4%ABtis_cabinet
+LVA,Lettland,Ost,Mittel-/Osteuropa,2,Kalvitis III,TP,2006-11-07,2007-12-20,majority,59,100,59,NA
+LVA,Lettland,Ost,Mittel-/Osteuropa,2,Godmanis II,LPP/LC,2007-12-20,2009-02-26,majority,59,100,59,NA
+LVA,Lettland,Ost,Mittel-/Osteuropa,2,Dombrovskis I,JL,2009-02-26,2010-03-17,majority,67,100,67,NA
+LVA,Lettland,Ost,Mittel-/Osteuropa,2,Dombrovskis II,JL,2010-03-17,2010-11-03,minority,44,100,44,https://en.wikipedia.org/wiki/Second_Dombrovskis_cabinet
+LVA,Lettland,Ost,Mittel-/Osteuropa,2,Dombrovskis III,V,2010-11-03,2011-10-25,majority,55,100,55,NA
+LVA,Lettland,Ost,Mittel-/Osteuropa,2,Dombrovskis IV,V,2011-10-25,2014-01-22,majority,50,100,50,NA
+LVA,Lettland,Ost,Mittel-/Osteuropa,2,Straujuma I,V,2014-01-22,2014-11-05,majority,63,100,63,NA
+LVA,Lettland,Ost,Mittel-/Osteuropa,2,Straujuma II,V,2014-11-05,2016-02-11,majority,61,100,61,NA
+LVA,Lettland,Ost,Mittel-/Osteuropa,2,Kucinskis I,ZZS,2016-02-11,2018-10-06,majority,61,100,61,NA
+LVA,Lettland,Ost,Mittel-/Osteuropa,2,Kucinskis II,ZZS,2018-10-06,2019-01-23,caretaker,32,100,32,NA
+LVA,Lettland,Ost,Mittel-/Osteuropa,2,Karins I,V,2019-01-23,2022-12-14,majority,53,100,53,NA
+LVA,Lettland,Ost,Mittel-/Osteuropa,2,Karins II,V,2022-12-14,2025-01-01,majority,54,100,54,NA
+LVA,Lettland,Ost,Mittel-/Osteuropa,2,Silinā,JV+ZZS+Progresīvie,2025-01-01,2026-01-01,minority,50,100,50,NA
+LVA,Lettland,Ost,Mittel-/Osteuropa,2,Kulbergs,AS+JV+NA+ZZS,2026-01-01,2027-01-01,majority,66,100,66,NA
+EST,Estland,Ost,Mittel-/Osteuropa,3,Laar I,RKI,1992-10-21,1994-11-03,majority,51,101,50.5,NA
+EST,Estland,Ost,Mittel-/Osteuropa,3,Tarand,SDE|M,1994-11-03,1995-04-17,majority,51,101,50.5,NA
+EST,Estland,Ost,Mittel-/Osteuropa,3,Vahi I,EKK,1995-04-17,1995-11-03,majority,57,101,56.4,NA
+EST,Estland,Ost,Mittel-/Osteuropa,3,Vahi II,EKK,1995-11-03,1996-12-01,majority,60,101,59.4,NA
+EST,Estland,Ost,Mittel-/Osteuropa,3,Vahi III,EKK,1996-12-01,1997-03-14,minority,18,101,17.8,NA
+EST,Estland,Ost,Mittel-/Osteuropa,3,Siimann,EKK,1997-03-14,1999-03-25,minority,18,101,17.8,https://en.wikipedia.org/wiki/Mart_Siimann%27s_cabinet
+EST,Estland,Ost,Mittel-/Osteuropa,3,Laar II,I,1999-03-25,2002-01-28,majority,53,101,52.5,NA
+EST,Estland,Ost,Mittel-/Osteuropa,3,Kallas S,ERe,2002-01-28,2003-04-10,minority,46,101,45.5,https://en.wikipedia.org/wiki/Siim_Kallas%27s_cabinet
+EST,Estland,Ost,Mittel-/Osteuropa,3,Parts,ERP,2003-04-10,2005-04-13,majority,60,101,59.4,NA
+EST,Estland,Ost,Mittel-/Osteuropa,3,Ansip I,ERe,2005-04-13,2007-04-05,majority,60,101,59.4,NA
+EST,Estland,Ost,Mittel-/Osteuropa,3,Ansip II,ERe,2007-04-05,2009-05-21,majority,60,101,59.4,NA
+EST,Estland,Ost,Mittel-/Osteuropa,3,Ansip III,ERe,2009-05-21,2011-04-05,minority,50,101,49.5,https://en.wikipedia.org/wiki/Andrus_Ansip%27s_second_cabinet
+EST,Estland,Ost,Mittel-/Osteuropa,3,Ansip IV,ERe,2011-04-05,2014-03-26,majority,56,101,55.4,NA
+EST,Estland,Ost,Mittel-/Osteuropa,3,Roivas I,ERe,2014-03-26,2015-04-09,majority,52,101,51.5,NA
+EST,Estland,Ost,Mittel-/Osteuropa,3,Roivas II,ERe,2015-04-09,2016-11-20,majority,59,101,58.4,NA
+EST,Estland,Ost,Mittel-/Osteuropa,3,Ratas I,EK,2016-11-20,2019-04-29,majority,56,101,55.4,NA
+EST,Estland,Ost,Mittel-/Osteuropa,3,Ratas II,EK,2019-04-29,2021-01-26,majority,57,101,56.4,NA
+EST,Estland,Ost,Mittel-/Osteuropa,3,Kallas K I,ERe,2021-01-26,2022-07-15,majority,60,101,59.4,NA
+EST,Estland,Ost,Mittel-/Osteuropa,3,Kallas K II,ERe,2022-07-15,2023-04-17,majority,56,101,55.4,NA
+EST,Estland,Ost,Mittel-/Osteuropa,3,Kallas K III,ERe,2023-04-17,2025-01-01,majority,60,101,59.4,NA
+EST,Estland,Ost,Mittel-/Osteuropa,3,Michal,Reformierakond+Eesti 200,2025-01-01,2026-01-01,majority,52,101,51.5,NA
+EST,Estland,Ost,Mittel-/Osteuropa,3,Michal,Reformierakond+Eesti 200,2026-01-01,2027-01-01,minority,50,101,49.5,NA
+BGR,Bulgarien,Ost,Mittel-/Osteuropa,4,Dimitrov,SDS,1991-11-05,1992-12-30,minority,110,240,45.8,https://en.wikipedia.org/wiki/Philip_Dimitrov_Government
+BGR,Bulgarien,Ost,Mittel-/Osteuropa,4,Berov,none,1992-12-30,1994-10-16,minority,0,240,0,https://en.wikipedia.org/wiki/Berov_Government
+BGR,Bulgarien,Ost,Mittel-/Osteuropa,4,Indzhova,none,1994-10-16,1995-01-26,caretaker,0,240,0,NA
+BGR,Bulgarien,Ost,Mittel-/Osteuropa,4,Videnov,KzB|DL,1995-01-26,1997-02-12,majority,125,240,52.1,NA
+BGR,Bulgarien,Ost,Mittel-/Osteuropa,4,Sofiyanski,SDS,1997-02-12,1997-05-21,caretaker,69,240,28.8,NA
+BGR,Bulgarien,Ost,Mittel-/Osteuropa,4,Kostov,ODS,1997-05-21,2001-07-24,majority,137,240,57.1,NA
+BGR,Bulgarien,Ost,Mittel-/Osteuropa,4,Sakskoburggotski,NDSV,2001-07-24,2005-08-17,majority,141,240,58.8,NA
+BGR,Bulgarien,Ost,Mittel-/Osteuropa,4,Stanishev,KzB|DL,2005-08-17,2009-07-27,majority,169,240,70.4,NA
+BGR,Bulgarien,Ost,Mittel-/Osteuropa,4,Borisov I,GERB,2009-07-27,2013-03-13,minority,116,240,48.3,https://de.wikipedia.org/wiki/Regierung_Borissow_I
+BGR,Bulgarien,Ost,Mittel-/Osteuropa,4,Raikov,none,2013-03-13,2013-05-29,caretaker,0,240,0,NA
+BGR,Bulgarien,Ost,Mittel-/Osteuropa,4,Oresharski,none,2013-05-29,2014-08-05,caretaker,120,240,50,NA
+BGR,Bulgarien,Ost,Mittel-/Osteuropa,4,Bliznashki,none,2014-08-05,2014-11-07,caretaker,0,240,0,NA
+BGR,Bulgarien,Ost,Mittel-/Osteuropa,4,Borisov II,GERB,2014-11-07,2017-01-25,minority,118,240,49.2,https://de.wikipedia.org/wiki/Regierung_Borissow_II
+BGR,Bulgarien,Ost,Mittel-/Osteuropa,4,Gerdzhikov,none,2017-01-25,2017-05-04,caretaker,84,240,35,NA
+BGR,Bulgarien,Ost,Mittel-/Osteuropa,4,Borisov III,GERB,2017-05-04,2021-05-12,majority,122,240,50.8,NA
+BGR,Bulgarien,Ost,Mittel-/Osteuropa,4,Yanev I,none,2021-05-12,2021-09-16,caretaker,0,240,0,NA
+BGR,Bulgarien,Ost,Mittel-/Osteuropa,4,Yanev II,none,2021-09-16,2021-12-13,caretaker,0,240,0,NA
+BGR,Bulgarien,Ost,Mittel-/Osteuropa,4,Petkov,PP,2021-12-13,2022-08-02,majority,134,240,55.8,NA
+BGR,Bulgarien,Ost,Mittel-/Osteuropa,4,Donev I,none,2022-08-02,2022-10-02,caretaker,0,240,0,NA
+BGR,Bulgarien,Ost,Mittel-/Osteuropa,4,Donev II,none,2022-10-02,2023-06-06,caretaker,0,240,0,NA
+BGR,Bulgarien,Ost,Mittel-/Osteuropa,4,Denkov,PP,2023-06-06,2025-01-01,majority,133,240,55.4,NA
+BGR,Bulgarien,Ost,Mittel-/Osteuropa,4,Zhelyazkov,GERB+BSP+ITN,2025-01-01,2026-01-01,minority,107,240,44.6,NA
+BGR,Bulgarien,Ost,Mittel-/Osteuropa,4,Radev I (Progressive Bulgaria),Progressive Bulgaria,2026-01-01,2027-01-01,majority,131,240,54.6,NA
+ROU,Rumänien,Ost,Mittel-/Osteuropa,5,Roman II,PD,1990-07-04,1991-10-16,majority,263,396,66.4,NA
+ROU,Rumänien,Ost,Mittel-/Osteuropa,5,Stolojan,none,1991-10-16,1992-11-13,caretaker,313,396,79,NA
+ROU,Rumänien,Ost,Mittel-/Osteuropa,5,Vacaroiu I,none,1992-11-13,1994-08-18,minority,117,341,34.3,https://de.wikipedia.org/wiki/Kabinett_V%C4%83c%C4%83roiu
+ROU,Rumänien,Ost,Mittel-/Osteuropa,5,Vacaroiu II,none,1994-08-18,1996-09-02,minority,147,341,43.1,https://de.wikipedia.org/wiki/Kabinett_V%C4%83c%C4%83roiu
+ROU,Rumänien,Ost,Mittel-/Osteuropa,5,Vacaroiu III,none,1996-09-02,1996-12-11,minority,117,341,34.3,NA
+ROU,Rumänien,Ost,Mittel-/Osteuropa,5,Ciorbea,PNT-CD,1996-12-11,1998-04-15,majority,200,343,58.3,NA
+ROU,Rumänien,Ost,Mittel-/Osteuropa,5,Vasile,PNT-CD,1998-04-15,1999-12-21,majority,200,343,58.3,NA
+ROU,Rumänien,Ost,Mittel-/Osteuropa,5,Isarescu,none,1999-12-21,2000-12-20,majority,200,343,58.3,NA
+ROU,Rumänien,Ost,Mittel-/Osteuropa,5,Nastase I,PSD,2000-12-20,2003-06-19,minority,155,345,44.9,https://en.wikipedia.org/wiki/N%C4%83stase_cabinet
+ROU,Rumänien,Ost,Mittel-/Osteuropa,5,Nastase II,PSD,2003-06-19,2004-12-29,minority,155,345,44.9,https://en.wikipedia.org/wiki/N%C4%83stase_cabinet
+ROU,Rumänien,Ost,Mittel-/Osteuropa,5,Popescu-Tariceanu I,PNL,2004-12-29,2006-12-07,minority,134,332,40.4,https://de.wikipedia.org/wiki/Kabinett_T%C4%83riceanu_I
+ROU,Rumänien,Ost,Mittel-/Osteuropa,5,Popescu-Tariceanu II,PNL,2006-12-07,2007-04-05,minority,134,332,40.4,NA
+ROU,Rumänien,Ost,Mittel-/Osteuropa,5,Popescu-Tariceanu III,PNL,2007-04-05,2008-12-22,minority,86,332,25.9,https://de.wikipedia.org/wiki/Kabinett_T%C4%83riceanu_II
+ROU,Rumänien,Ost,Mittel-/Osteuropa,5,Boc I,PD-L,2008-12-22,2009-12-23,majority,225,334,67.4,NA
+ROU,Rumänien,Ost,Mittel-/Osteuropa,5,Boc II,PD-L,2009-12-23,2010-05-19,minority,137,334,41,NA
+ROU,Rumänien,Ost,Mittel-/Osteuropa,5,Boc III,PD-L,2010-05-19,2012-02-09,minority,153,334,45.8,https://de.wikipedia.org/wiki/Kabinett_Boc_II
+ROU,Rumänien,Ost,Mittel-/Osteuropa,5,Ungureanu,PD-L,2012-02-09,2012-05-07,minority,158,334,47.3,NA
+ROU,Rumänien,Ost,Mittel-/Osteuropa,5,Ponta I,PSD,2012-05-07,2012-12-21,minority,147,334,44,https://de.wikipedia.org/wiki/Kabinett_Ponta_I
+ROU,Rumänien,Ost,Mittel-/Osteuropa,5,Ponta II,PSD,2012-12-21,2014-03-04,majority,273,412,66.3,NA
+ROU,Rumänien,Ost,Mittel-/Osteuropa,5,Ponta III,PSD,2014-03-04,2014-12-15,minority,191,412,46.4,https://de.wikipedia.org/wiki/Kabinett_Ponta_III
+ROU,Rumänien,Ost,Mittel-/Osteuropa,5,Ponta IV,PSD,2014-12-15,2015-11-10,minority,195,412,47.3,https://de.wikipedia.org/wiki/Kabinett_Ponta_IV
+ROU,Rumänien,Ost,Mittel-/Osteuropa,5,Ciolos,none,2015-11-10,2017-01-04,caretaker,0,412,0,NA
+ROU,Rumänien,Ost,Mittel-/Osteuropa,5,Grindeanu,PSD,2017-01-04,2017-06-29,majority,174,329,52.9,NA
+ROU,Rumänien,Ost,Mittel-/Osteuropa,5,Tudose,PSD,2017-06-29,2018-01-29,majority,174,329,52.9,NA
+ROU,Rumänien,Ost,Mittel-/Osteuropa,5,Dancila I,PSD,2018-01-29,2019-11-04,majority,174,329,52.9,NA
+ROU,Rumänien,Ost,Mittel-/Osteuropa,5,Orban I,PNL,2019-11-04,2020-03-14,minority,69,329,21,NA
+ROU,Rumänien,Ost,Mittel-/Osteuropa,5,Orban II,PNL,2020-03-14,2020-12-23,minority,69,329,21,https://de.wikipedia.org/wiki/Kabinett_Ludovic_Orban_II
+ROU,Rumänien,Ost,Mittel-/Osteuropa,5,Citu,PNL,2020-12-23,2021-11-25,majority,169,330,51.2,NA
+ROU,Rumänien,Ost,Mittel-/Osteuropa,5,Ciuca,PNL,2021-11-25,2025-01-01,majority,224,330,67.9,NA
+ROU,Rumänien,Ost,Mittel-/Osteuropa,5,Bolojan,PNL+PSD+UDMR+others,2025-01-01,2026-01-01,majority,214,330,64.7,NA
+ROU,Rumänien,Ost,Mittel-/Osteuropa,5,Niculescu,PSD (cabinet only),2026-01-01,2027-01-01,minority,106,330,32,NA
+HRV,Kroatien,Ost,Mittel-/Osteuropa,6,Racan I,SPH,2000-01-27,2001-06-04,majority,93,151,61.6,NA
+HRV,Kroatien,Ost,Mittel-/Osteuropa,6,Racan II,SPH,2001-06-04,2002-07-30,majority,89,151,58.9,NA
+HRV,Kroatien,Ost,Mittel-/Osteuropa,6,Racan III,SPH,2002-07-30,2003-12-23,minority,65,151,43,https://en.wikipedia.org/wiki/Cabinet_of_Ivica_Ra%C4%8Dan_II
+HRV,Kroatien,Ost,Mittel-/Osteuropa,6,Sanader I,HDZ,2003-12-23,2006-02-11,minority,66,152,43.4,https://en.wikipedia.org/wiki/Cabinet_of_Ivo_Sanader_I
+HRV,Kroatien,Ost,Mittel-/Osteuropa,6,Sanader II,HDZ,2006-02-11,2008-01-12,minority,66,152,43.4,https://de.wikipedia.org/wiki/Kabinett_Sanader_II
+HRV,Kroatien,Ost,Mittel-/Osteuropa,6,Sanader III,HDZ,2008-01-12,2009-07-06,majority,77,153,50.3,NA
+HRV,Kroatien,Ost,Mittel-/Osteuropa,6,Kosor I,HDZ,2009-07-06,2010-07-10,majority,77,153,50.3,NA
+HRV,Kroatien,Ost,Mittel-/Osteuropa,6,Kosor II,HDZ,2010-07-10,2011-12-23,minority,75,153,49,https://de.wikipedia.org/wiki/Kabinett_Kosor
+HRV,Kroatien,Ost,Mittel-/Osteuropa,6,Milanovic,SPH,2011-12-23,2016-01-22,majority,77,151,51,NA
+HRV,Kroatien,Ost,Mittel-/Osteuropa,6,Oreskovic,none,2016-01-22,2016-10-19,minority,69,151,45.7,https://en.wikipedia.org/wiki/Cabinet_of_Tihomir_Ore%C5%A1kovi%C4%87
+HRV,Kroatien,Ost,Mittel-/Osteuropa,6,Plenkovic I,HDZ,2016-10-19,2017-07-09,minority,74,151,49,https://de.wikipedia.org/wiki/Kabinett_Plenkovi%C4%87_I
+HRV,Kroatien,Ost,Mittel-/Osteuropa,6,Plenkovic II,HDZ,2017-07-09,2020-07-23,minority,70,151,46.4,https://en.wikipedia.org/wiki/Cabinet_of_Andrej_Plenkovi%C4%87_II
+HRV,Kroatien,Ost,Mittel-/Osteuropa,6,Plenkovic III,HDZ,2020-07-23,2025-01-01,minority,74,151,49,https://de.wikipedia.org/wiki/Kabinett_Plenkovi%C4%87_III
+HRV,Kroatien,Ost,Mittel-/Osteuropa,6,Plenković III,HDZ+DP,2025-01-01,2027-01-01,majority,79,151,52.3,NA
+SVN,Slowenien,Ost,Mittel-/Osteuropa,7,Peterle,NSI,1990-05-16,1992-04-22,majority,47,80,58.8,NA
+SVN,Slowenien,Ost,Mittel-/Osteuropa,7,Drnovsek I,LDS,1992-04-22,1993-01-12,majority,40,80,50,NA
+SVN,Slowenien,Ost,Mittel-/Osteuropa,7,Drnovsek II,LDS,1993-01-12,1994-04-08,majority,55,90,61.1,NA
+SVN,Slowenien,Ost,Mittel-/Osteuropa,7,Drnovsek III,LDS,1994-04-08,1996-01-26,majority,51,90,56.7,NA
+SVN,Slowenien,Ost,Mittel-/Osteuropa,7,Drnovsek IV,LDS,1996-01-26,1997-02-27,minority,37,90,41.1,https://sl.wikipedia.org/wiki/6._vlada_Republike_Slovenije
+SVN,Slowenien,Ost,Mittel-/Osteuropa,7,Drnovsek V,LDS,1997-02-27,2000-06-07,majority,49,90,54.4,NA
+SVN,Slowenien,Ost,Mittel-/Osteuropa,7,Bajuk,SLS,2000-06-07,2000-11-30,minority,35,90,38.9,https://de.wikipedia.org/wiki/Kabinett_Bajuk
+SVN,Slowenien,Ost,Mittel-/Osteuropa,7,Drnovsek VI,LDS,2000-11-30,2002-12-19,majority,54,90,60,NA
+SVN,Slowenien,Ost,Mittel-/Osteuropa,7,Rop I,LDS,2002-12-19,2004-04-08,majority,58,90,64.4,NA
+SVN,Slowenien,Ost,Mittel-/Osteuropa,7,Rop II,LDS,2004-04-08,2004-12-03,majority,49,90,54.4,NA
+SVN,Slowenien,Ost,Mittel-/Osteuropa,7,Jansa I,SDS,2004-12-03,2008-11-21,majority,49,90,54.4,NA
+SVN,Slowenien,Ost,Mittel-/Osteuropa,7,Pahor I,ZL-SD,2008-11-21,2011-06-27,majority,50,90,55.6,NA
+SVN,Slowenien,Ost,Mittel-/Osteuropa,7,Pahor II,ZL-SD,2011-06-27,2012-01-28,minority,33,90,36.7,https://de.wikipedia.org/wiki/Kabinett_Pahor
+SVN,Slowenien,Ost,Mittel-/Osteuropa,7,Jansa II,SDS,2012-01-28,2013-03-20,majority,50,90,55.6,NA
+SVN,Slowenien,Ost,Mittel-/Osteuropa,7,Bratusek,LZJ-PS,2013-03-20,2014-08-25,majority,52,90,57.8,NA
+SVN,Slowenien,Ost,Mittel-/Osteuropa,7,Cerar,SMC,2014-08-25,2018-08-17,majority,52,90,57.8,NA
+SVN,Slowenien,Ost,Mittel-/Osteuropa,7,Sarec,LMS,2018-08-17,2020-03-03,minority,43,90,47.8,https://de.wikipedia.org/wiki/Kabinett_%C5%A0arec
+SVN,Slowenien,Ost,Mittel-/Osteuropa,7,Jansa III,SDS,2020-03-03,2020-12-18,majority,47,90,52.2,NA
+SVN,Slowenien,Ost,Mittel-/Osteuropa,7,Jansa IV,SDS,2020-12-18,2022-06-01,minority,42,90,46.7,https://de.wikipedia.org/wiki/Kabinett_Jan%C5%A1a_III
+SVN,Slowenien,Ost,Mittel-/Osteuropa,7,Golob,GS,2022-06-01,2025-01-01,majority,53,90,58.9,NA
+SVN,Slowenien,Ost,Mittel-/Osteuropa,7,Golob III,GS+SD+Levica,2025-01-01,2026-01-01,majority,73,90,81.1,NA
+SVN,Slowenien,Ost,Mittel-/Osteuropa,7,Janša IV,SDS+NSi+Demokrati+Fokus+SLS,2026-01-01,2027-01-01,minority,43,90,47.8,NA
+HUN,Ungarn,Ost,Mittel-/Osteuropa,8,Antall,MDF,1990-05-23,1993-12-21,majority,229,386,59.3,NA
+HUN,Ungarn,Ost,Mittel-/Osteuropa,8,Boross,MDF,1993-12-21,1994-07-15,majority,229,386,59.3,NA
+HUN,Ungarn,Ost,Mittel-/Osteuropa,8,Horn,MSZP,1994-07-15,1998-07-06,majority,278,386,72,NA
+HUN,Ungarn,Ost,Mittel-/Osteuropa,8,Orban I,Fi-MPSz,1998-07-06,2002-05-27,majority,213,386,55.2,NA
+HUN,Ungarn,Ost,Mittel-/Osteuropa,8,Medgyessy,MSZP,2002-05-27,2004-09-29,majority,198,386,51.3,NA
+HUN,Ungarn,Ost,Mittel-/Osteuropa,8,Gyurcsany I,MSZP,2004-09-29,2006-06-09,majority,198,386,51.3,NA
+HUN,Ungarn,Ost,Mittel-/Osteuropa,8,Gyurcsany II,MSZP,2006-06-09,2008-05-02,majority,210,386,54.4,NA
+HUN,Ungarn,Ost,Mittel-/Osteuropa,8,Gyurcsany III,MSZP,2008-05-02,2009-04-14,minority,190,386,49.2,https://en.wikipedia.org/wiki/Second_Gyurcs%C3%A1ny_Government
+HUN,Ungarn,Ost,Mittel-/Osteuropa,8,Bajnai,none,2009-04-14,2010-05-29,minority,190,386,49.2,https://en.wikipedia.org/wiki/Bajnai_government
+HUN,Ungarn,Ost,Mittel-/Osteuropa,8,Orban II,Fi-MPSz,2010-05-29,2014-05-10,majority,263,386,68.1,NA
+HUN,Ungarn,Ost,Mittel-/Osteuropa,8,Orban III,Fi-MPSz,2014-05-10,2018-05-10,majority,133,199,66.8,NA
+HUN,Ungarn,Ost,Mittel-/Osteuropa,8,Orban IV,Fi-MPSz,2018-05-10,2022-05-16,majority,133,199,66.8,NA
+HUN,Ungarn,Ost,Mittel-/Osteuropa,8,Orban V,Fi+KDNP,2022-05-16,2025-01-01,majority,135,199,67.8,https://de.wikipedia.org/wiki/Kabinett_Orb%C3%A1n_V
+HUN,Ungarn,Ost,Mittel-/Osteuropa,8,Orbán V,Fidesz+KDNP,2025-01-01,2026-01-01,majority,135,199,67.8,NA
+HUN,Ungarn,Ost,Mittel-/Osteuropa,8,Magyar I (Tisza),Tisza Párt,2026-01-01,2027-01-01,majority,141,199,70.9,NA
+SVK,Slowakei,Ost,Mittel-/Osteuropa,9,Meciar I,VPN,1990-06-27,1991-04-23,majority,86,150,57.3,NA
+SVK,Slowakei,Ost,Mittel-/Osteuropa,9,Carnogursky,KDH,1991-04-23,1992-06-24,majority,86,150,57.3,NA
+SVK,Slowakei,Ost,Mittel-/Osteuropa,9,Meciar II,HZDS,1992-06-24,1993-01-12,majority,89,150,59.3,NA
+SVK,Slowakei,Ost,Mittel-/Osteuropa,9,Meciar III,HZDS,1993-01-12,1993-03-19,majority,89,150,59.3,NA
+SVK,Slowakei,Ost,Mittel-/Osteuropa,9,Meciar IV,HZDS,1993-03-19,1993-11-17,minority,66,150,44,https://de.wikipedia.org/wiki/Regierung_Vladim%C3%ADr_Me%C4%8Diar_III
+SVK,Slowakei,Ost,Mittel-/Osteuropa,9,Meciar V,HZDS,1993-11-17,1994-03-16,majority,81,150,54,NA
+SVK,Slowakei,Ost,Mittel-/Osteuropa,9,Moravcik,DUS,1994-03-16,1994-12-13,minority,71,150,47.3,https://sk.wikipedia.org/wiki/Vl%C3%A1da_Slovenskej_republiky_od_15._marca_1994_do_13._decembra_1994
+SVK,Slowakei,Ost,Mittel-/Osteuropa,9,Meciar VI,HZDS,1994-12-13,1998-10-30,majority,83,150,55.3,NA
+SVK,Slowakei,Ost,Mittel-/Osteuropa,9,Dzurinda I,SDK,1998-10-30,2002-10-16,majority,93,150,62,NA
+SVK,Slowakei,Ost,Mittel-/Osteuropa,9,Dzurinda II,SDKU-DS,2002-10-16,2006-02-08,majority,78,150,52,NA
+SVK,Slowakei,Ost,Mittel-/Osteuropa,9,Dzurinda III,SDKU-DS,2006-02-08,2006-07-04,caretaker,57,150,38,NA
+SVK,Slowakei,Ost,Mittel-/Osteuropa,9,Fico I,Smer,2006-07-04,2010-07-08,majority,85,150,56.7,NA
+SVK,Slowakei,Ost,Mittel-/Osteuropa,9,Radicova I,SDKU-DS,2010-07-08,2011-10-20,minority,71,150,47.3,https://en.wikipedia.org/wiki/Radi%C4%8Dov%C3%A1%27s_Cabinet
+SVK,Slowakei,Ost,Mittel-/Osteuropa,9,Radicova II,SDKU-DS,2011-10-20,2012-04-04,caretaker,69,150,46,NA
+SVK,Slowakei,Ost,Mittel-/Osteuropa,9,Fico II,Smer,2012-04-04,2016-03-23,majority,83,150,55.3,NA
+SVK,Slowakei,Ost,Mittel-/Osteuropa,9,Fico III,Smer,2016-03-23,2016-09-01,majority,85,150,56.7,NA
+SVK,Slowakei,Ost,Mittel-/Osteuropa,9,Fico IV,Smer,2016-09-01,2018-03-22,majority,75,150,50,NA
+SVK,Slowakei,Ost,Mittel-/Osteuropa,9,Pellegrini,Smer,2018-03-22,2020-03-21,majority,75,150,50,NA
+SVK,Slowakei,Ost,Mittel-/Osteuropa,9,Matovic,OLaNO,2020-03-21,2021-04-01,majority,95,150,63.3,NA
+SVK,Slowakei,Ost,Mittel-/Osteuropa,9,Heger I,OLaNO,2021-04-01,2022-09-13,majority,95,150,63.3,NA
+SVK,Slowakei,Ost,Mittel-/Osteuropa,9,Heger II,OLaNO,2022-09-13,2023-05-15,majority,82,150,54.7,NA
+SVK,Slowakei,Ost,Mittel-/Osteuropa,9,Odor,none,2023-05-15,2025-01-01,caretaker,0,150,0,NA
+SVK,Slowakei,Ost,Mittel-/Osteuropa,9,Fico IV,Smer-SD+Hlas-SD+SNS,2025-01-01,2027-01-01,minority,74,150,49.3,NA
+CZE,Tschechien,Ost,Mittel-/Osteuropa,10,Pithart,OF,1990-06-29,1992-07-02,majority,168,200,84,NA
+CZE,Tschechien,Ost,Mittel-/Osteuropa,10,Klaus I,ODS,1992-07-02,1993-01-01,majority,105,200,52.5,NA
+CZE,Tschechien,Ost,Mittel-/Osteuropa,10,Klaus II,ODS,1993-01-01,1996-07-02,majority,105,200,52.5,NA
+CZE,Tschechien,Ost,Mittel-/Osteuropa,10,Klaus III,ODS,1996-07-02,1998-01-02,minority,99,200,49.5,https://en.wikipedia.org/wiki/V%C3%A1clav_Klaus%27_Second_Cabinet
+CZE,Tschechien,Ost,Mittel-/Osteuropa,10,Tosovsky,none,1998-01-02,1998-07-17,caretaker,31,200,15.5,NA
+CZE,Tschechien,Ost,Mittel-/Osteuropa,10,Zeman,CSSD,1998-07-17,2002-07-15,minority,74,200,37,https://en.wikipedia.org/wiki/Cabinet_of_Milo%C5%A1_Zeman
+CZE,Tschechien,Ost,Mittel-/Osteuropa,10,Spidla,CSSD,2002-07-15,2004-08-04,majority,101,200,50.5,NA
+CZE,Tschechien,Ost,Mittel-/Osteuropa,10,Gross,CSSD,2004-08-04,2005-04-25,majority,101,200,50.5,NA
+CZE,Tschechien,Ost,Mittel-/Osteuropa,10,Paroubek,CSSD,2005-04-25,2006-08-16,majority,101,200,50.5,NA
+CZE,Tschechien,Ost,Mittel-/Osteuropa,10,Topolanek I,ODS,2006-08-16,2007-01-09,minority,81,200,40.5,NA
+CZE,Tschechien,Ost,Mittel-/Osteuropa,10,Topolanek II,ODS,2007-01-09,2009-04-09,majority,100,200,50,NA
+CZE,Tschechien,Ost,Mittel-/Osteuropa,10,Fischer,none,2009-04-09,2010-06-28,caretaker,2,200,1,NA
+CZE,Tschechien,Ost,Mittel-/Osteuropa,10,Necas I,ODS,2010-06-28,2012-04-27,majority,115,200,57.5,NA
+CZE,Tschechien,Ost,Mittel-/Osteuropa,10,Necas II,ODS,2012-04-27,2013-07-10,minority,98,200,49,https://en.wikipedia.org/wiki/Cabinet_of_Petr_Ne%C4%8Das
+CZE,Tschechien,Ost,Mittel-/Osteuropa,10,Rusnok,none,2013-07-10,2014-01-17,caretaker,4,200,2,NA
+CZE,Tschechien,Ost,Mittel-/Osteuropa,10,Sobotka,CSSD,2014-01-17,2017-12-13,majority,111,200,55.5,NA
+CZE,Tschechien,Ost,Mittel-/Osteuropa,10,Babis I,ANO,2017-12-13,2018-06-27,caretaker,78,200,39,NA
+CZE,Tschechien,Ost,Mittel-/Osteuropa,10,Babis II,ANO,2018-06-27,2021-12-17,minority,93,200,46.5,https://en.wikipedia.org/wiki/Second_cabinet_of_Andrej_Babi%C5%A1
+CZE,Tschechien,Ost,Mittel-/Osteuropa,10,Fiala,ODS,2021-12-17,2025-01-01,majority,108,200,54,NA
+CZE,Tschechien,Ost,Mittel-/Osteuropa,10,Babiš II,ANO+SPD+Motoristé sobě,2025-01-01,2027-01-01,majority,108,200,54,NA
+POL,Polen,Ost,Mittel-/Osteuropa,11,Mazowiecki,S,1989-08-24,1991-01-12,majority,437,460,95,NA
+POL,Polen,Ost,Mittel-/Osteuropa,11,Bielecki,KLD,1991-01-12,1991-12-23,minority,103,460,22.4,https://en.wikipedia.org/wiki/Jan_Krzysztof_Bielecki
+POL,Polen,Ost,Mittel-/Osteuropa,11,Olszewski,PC,1991-12-23,1992-06-05,minority,121,460,26.3,NA
+POL,Polen,Ost,Mittel-/Osteuropa,11,Pawlak I,PSL,1992-06-05,1992-07-11,caretaker,48,460,10.4,NA
+POL,Polen,Ost,Mittel-/Osteuropa,11,Suchocka I,D|W|U,1992-07-11,1993-05-28,majority,244,460,53,NA
+POL,Polen,Ost,Mittel-/Osteuropa,11,Suchocka II,D|W|U,1993-05-28,1993-10-26,caretaker,244,460,53,NA
+POL,Polen,Ost,Mittel-/Osteuropa,11,Pawlak II,PSL,1993-10-26,1995-03-06,majority,303,460,65.9,NA
+POL,Polen,Ost,Mittel-/Osteuropa,11,Oleksy,SLD,1995-03-06,1996-02-07,majority,303,460,65.9,NA
+POL,Polen,Ost,Mittel-/Osteuropa,11,Cimoszewicz,SLD,1996-02-07,1997-10-31,majority,303,460,65.9,NA
+POL,Polen,Ost,Mittel-/Osteuropa,11,Buzek I,AWS,1997-10-31,2000-06-07,majority,261,460,56.7,NA
+POL,Polen,Ost,Mittel-/Osteuropa,11,Buzek II,AWS,2000-06-07,2001-10-19,minority,201,460,43.7,https://en.wikipedia.org/wiki/Cabinet_of_Jerzy_Buzek
+POL,Polen,Ost,Mittel-/Osteuropa,11,Miller I,SLD,2001-10-19,2003-03-01,majority,258,460,56.1,NA
+POL,Polen,Ost,Mittel-/Osteuropa,11,Miller II,SLD,2003-03-01,2004-05-02,minority,216,460,47,https://en.wikipedia.org/wiki/Cabinet_of_Leszek_Miller
+POL,Polen,Ost,Mittel-/Osteuropa,11,Belka,SLD,2004-05-02,2005-10-31,majority,257,460,55.9,NA
+POL,Polen,Ost,Mittel-/Osteuropa,11,Marcinkiewicz I,PiS,2005-10-31,2006-05-05,minority,155,460,33.7,NA
+POL,Polen,Ost,Mittel-/Osteuropa,11,Marcinkiewicz II,PiS,2006-05-05,2006-07-14,majority,245,460,53.3,NA
+POL,Polen,Ost,Mittel-/Osteuropa,11,Kaczynski,PiS,2006-07-14,2007-11-16,majority,245,460,53.3,NA
+POL,Polen,Ost,Mittel-/Osteuropa,11,Tusk I,PO,2007-11-16,2011-11-18,majority,240,460,52.2,NA
+POL,Polen,Ost,Mittel-/Osteuropa,11,Tusk II,PO,2011-11-18,2014-09-22,majority,235,460,51.1,NA
+POL,Polen,Ost,Mittel-/Osteuropa,11,Kopacz,PO,2014-09-22,2015-11-16,majority,235,460,51.1,NA
+POL,Polen,Ost,Mittel-/Osteuropa,11,Szydlo,PiS,2015-11-16,2017-12-11,majority,235,460,51.1,NA
+POL,Polen,Ost,Mittel-/Osteuropa,11,Morawiecki I,PiS,2017-12-11,2019-11-15,majority,235,460,51.1,NA
+POL,Polen,Ost,Mittel-/Osteuropa,11,Morawiecki II,PiS,2019-11-15,2025-01-01,majority,235,460,51.1,NA
+POL,Polen,Ost,Mittel-/Osteuropa,11,Tusk,KO+TD+Lewica+PL2050,2025-01-01,2027-01-01,majority,239,460,51.9,NA
+GRC,Griechenland,Süd,Südeuropa,13,Karamanlis Kon I,ND,1974-11-21,1977-11-28,majority,220,300,73.3,NA
+GRC,Griechenland,Süd,Südeuropa,13,Karamanlis Kon II,ND,1977-11-28,1980-05-09,majority,171,300,57,NA
+GRC,Griechenland,Süd,Südeuropa,13,Rallis,ND,1980-05-09,1981-10-21,majority,173,300,57.7,NA
+GRC,Griechenland,Süd,Südeuropa,13,Papandreou A I,PASOK,1981-10-21,1985-06-05,majority,171,300,57,NA
+GRC,Griechenland,Süd,Südeuropa,13,Papandreou A II,PASOK,1985-06-05,1985-07-26,majority,161,300,53.7,NA
+GRC,Griechenland,Süd,Südeuropa,13,Papandreou A III,PASOK,1985-07-26,1989-07-02,majority,161,300,53.7,NA
+GRC,Griechenland,Süd,Südeuropa,13,Tzannetakis,ND,1989-07-02,1989-10-11,majority,173,300,57.7,NA
+GRC,Griechenland,Süd,Südeuropa,13,Grivas,none,1989-10-11,1989-11-23,caretaker,0,300,0,NA
+GRC,Griechenland,Süd,Südeuropa,13,Zolotas I,none,1989-11-23,1990-02-13,caretaker,297,300,99,NA
+GRC,Griechenland,Süd,Südeuropa,13,Zolotas II,none,1990-02-13,1990-04-11,caretaker,0,300,0,NA
+GRC,Griechenland,Süd,Südeuropa,13,Mitsotakis Kon,ND,1990-04-11,1993-10-13,majority,150,300,50,NA
+GRC,Griechenland,Süd,Südeuropa,13,Papandreou A IV,PASOK,1993-10-13,1996-01-22,majority,170,300,56.7,NA
+GRC,Griechenland,Süd,Südeuropa,13,Simitis I,PASOK,1996-01-22,1996-09-24,majority,170,300,56.7,NA
+GRC,Griechenland,Süd,Südeuropa,13,Simitis II,PASOK,1996-09-24,2000-04-13,majority,162,300,54,NA
+GRC,Griechenland,Süd,Südeuropa,13,Simitis III,PASOK,2000-04-13,2004-03-10,majority,158,300,52.7,NA
+GRC,Griechenland,Süd,Südeuropa,13,Karamanlis Kos I,ND,2004-03-10,2007-10-01,majority,166,300,55.3,NA
+GRC,Griechenland,Süd,Südeuropa,13,Karamanlis Kos II,ND,2007-10-01,2009-10-06,majority,152,300,50.7,NA
+GRC,Griechenland,Süd,Südeuropa,13,Papandreou G,PASOK,2009-10-06,2011-11-11,majority,160,300,53.3,NA
+GRC,Griechenland,Süd,Südeuropa,13,Papademos,none,2011-11-11,2012-05-16,caretaker,266,300,88.7,NA
+GRC,Griechenland,Süd,Südeuropa,13,Pikramenos,none,2012-05-16,2012-06-20,caretaker,0,300,0,NA
+GRC,Griechenland,Süd,Südeuropa,13,Samaras I,ND,2012-06-20,2013-06-25,majority,179,300,59.7,NA
+GRC,Griechenland,Süd,Südeuropa,13,Samaras II,ND,2013-06-25,2015-01-27,majority,162,300,54,NA
+GRC,Griechenland,Süd,Südeuropa,13,Tsipras I,SYRIZA,2015-01-27,2015-09-21,majority,162,300,54,NA
+GRC,Griechenland,Süd,Südeuropa,13,Tsipras II,SYRIZA,2015-09-21,2019-01-13,majority,155,300,51.7,NA
+GRC,Griechenland,Süd,Südeuropa,13,Tsipras III,SYRIZA,2019-01-13,2019-07-08,minority,145,300,48.3,https://de.wikipedia.org/wiki/Kabinett_Alexis_Tsipras_II
+GRC,Griechenland,Süd,Südeuropa,13,Mitsotakis Kyr I,ND,2019-07-08,2023-05-25,majority,158,300,52.7,NA
+GRC,Griechenland,Süd,Südeuropa,13,Sarmas,none,2023-05-25,2023-06-26,caretaker,0,300,0,NA
+GRC,Griechenland,Süd,Südeuropa,13,Mitsotakis Kyr II,ND,2023-06-26,2025-01-01,majority,158,300,52.7,NA
+GRC,Griechenland,Süd,Südeuropa,13,Mitsotakis II,Νέα Δημοκρατία,2025-01-01,2027-01-01,majority,158,300,52.7,NA
+MLT,Malta,Süd,Südeuropa,14,Boffa,PL,1947-10-27,1950-09-04,majority,24,40,60,NA
+MLT,Malta,Süd,Südeuropa,14,Mizzi,PN,1950-09-04,1951-05-06,minority,12,40,30,NA
+MLT,Malta,Süd,Südeuropa,14,Borg Olivier I,PN,1951-05-06,1953-12-14,minority,15,40,37.5,https://en.wikipedia.org/wiki/George_Borg_Olivier
+MLT,Malta,Süd,Südeuropa,14,Borg Olivier II,PN,1953-12-14,1955-02-28,minority,18,40,45,https://en.wikipedia.org/wiki/George_Borg_Olivier
+MLT,Malta,Süd,Südeuropa,14,Mintoff I,PL,1955-02-28,1962-03-05,majority,23,40,57.5,NA
+MLT,Malta,Süd,Südeuropa,14,Borg Olivier III,PN,1962-03-05,1966-04-07,majority,25,50,50,NA
+MLT,Malta,Süd,Südeuropa,14,Borg Olivier IV,PN,1966-04-07,1971-06-21,majority,28,50,56,NA
+MLT,Malta,Süd,Südeuropa,14,Mintoff II,PL,1971-06-21,1974-09-30,majority,28,55,50.9,NA
+MLT,Malta,Süd,Südeuropa,14,Mintoff III,PL,1974-09-30,1976-09-25,majority,28,55,50.9,NA
+MLT,Malta,Süd,Südeuropa,14,Mintoff IV,PL,1976-09-25,1981-12-18,majority,34,65,52.3,NA
+MLT,Malta,Süd,Südeuropa,14,Mintoff V,PL,1981-12-18,1984-12-22,majority,34,65,52.3,NA
+MLT,Malta,Süd,Südeuropa,14,Mifsud Bonnici,PL,1984-12-22,1987-05-12,majority,34,65,52.3,NA
+MLT,Malta,Süd,Südeuropa,14,Fenech Adami I,PN,1987-05-12,1992-02-27,majority,35,69,50.7,NA
+MLT,Malta,Süd,Südeuropa,14,Fenech Adami II,PN,1992-02-27,1996-10-28,majority,34,65,52.3,NA
+MLT,Malta,Süd,Südeuropa,14,Sant,PL,1996-10-28,1998-09-06,majority,35,69,50.7,NA
+MLT,Malta,Süd,Südeuropa,14,Fenech Adami III,PN,1998-09-06,2003-04-15,majority,35,65,53.8,NA
+MLT,Malta,Süd,Südeuropa,14,Fenech Adami IV,PN,2003-04-15,2004-03-23,majority,35,65,53.8,NA
+MLT,Malta,Süd,Südeuropa,14,Gonzi I,PN,2004-03-23,2008-03-12,majority,35,65,53.8,NA
+MLT,Malta,Süd,Südeuropa,14,Gonzi II,PN,2008-03-12,2013-03-11,majority,35,69,50.7,NA
+MLT,Malta,Süd,Südeuropa,14,Muscat I,PL,2013-03-11,2017-06-06,majority,39,69,56.5,NA
+MLT,Malta,Süd,Südeuropa,14,Muscat II,PL,2017-06-06,2020-01-13,majority,37,67,55.2,NA
+MLT,Malta,Süd,Südeuropa,14,Abela,PL,2020-01-13,2025-01-01,majority,37,67,55.2,NA
+MLT,Malta,Süd,Südeuropa,14,Abela II,Partit Laburista,2025-01-01,2026-01-01,majority,39,67,58.5,NA
+MLT,Malta,Süd,Südeuropa,14,Abela III,Partit Laburista,2026-01-01,2027-01-01,majority,36,67,53.7,NA
+ITA,Italien,Süd,Südeuropa,15,De Gasperi I,DC,1946-07-13,1947-02-02,majority,449,556,80.8,NA
+ITA,Italien,Süd,Südeuropa,15,De Gasperi II,DC,1947-02-02,1947-05-31,majority,426,556,76.6,NA
+ITA,Italien,Süd,Südeuropa,15,De Gasperi III,DC,1947-05-31,1948-05-23,minority,272,556,48.9,https://de.wikipedia.org/wiki/Kabinett_De_Gasperi_III
+ITA,Italien,Süd,Südeuropa,15,De Gasperi IV,DC,1948-05-23,1950-01-21,majority,366,574,63.8,NA
+ITA,Italien,Süd,Südeuropa,15,De Gasperi V,DC,1950-01-21,1951-07-26,majority,347,574,60.5,NA
+ITA,Italien,Süd,Südeuropa,15,De Gasperi VI,DC,1951-07-26,1953-07-16,majority,314,574,54.7,NA
+ITA,Italien,Süd,Südeuropa,15,De Gasperi VII,DC,1953-07-16,1953-08-17,minority,263,590,44.6,NA
+ITA,Italien,Süd,Südeuropa,15,Pella,DC,1953-08-17,1954-01-18,minority,263,590,44.6,NA
+ITA,Italien,Süd,Südeuropa,15,Fanfani I,DC,1954-01-18,1954-02-10,minority,263,590,44.6,NA
+ITA,Italien,Süd,Südeuropa,15,Scelba,DC,1954-02-10,1955-07-22,majority,295,590,50,NA
+ITA,Italien,Süd,Südeuropa,15,Segni I,DC,1955-07-22,1957-05-19,majority,295,590,50,NA
+ITA,Italien,Süd,Südeuropa,15,Zoli,DC,1957-05-19,1958-07-01,minority,263,590,44.6,https://en.wikipedia.org/wiki/Zoli_government
+ITA,Italien,Süd,Südeuropa,15,Fanfani II,DC,1958-07-01,1959-02-15,minority,295,596,49.5,https://de.wikipedia.org/wiki/Kabinett_Fanfani_II
+ITA,Italien,Süd,Südeuropa,15,Segni II,DC,1959-02-15,1960-03-26,minority,273,596,45.8,https://en.wikipedia.org/wiki/Second_Segni_government
+ITA,Italien,Süd,Südeuropa,15,Tambroni,DC,1960-03-26,1960-07-26,minority,273,596,45.8,https://en.wikipedia.org/wiki/Tambroni_Cabinet
+ITA,Italien,Süd,Südeuropa,15,Fanfani III,DC,1960-07-26,1962-02-21,minority,273,596,45.8,https://en.wikipedia.org/wiki/Third_Fanfani_government
+ITA,Italien,Süd,Südeuropa,15,Fanfani IV,DC,1962-02-21,1963-06-21,majority,301,596,50.5,NA
+ITA,Italien,Süd,Südeuropa,15,Leone I,DC,1963-06-21,1963-12-04,minority,260,630,41.3,https://en.wikipedia.org/wiki/First_Leone_government
+ITA,Italien,Süd,Südeuropa,15,Moro I,DC,1963-12-04,1964-07-22,majority,386,630,61.3,NA
+ITA,Italien,Süd,Südeuropa,15,Moro II,DC,1964-07-22,1966-02-23,majority,386,630,61.3,NA
+ITA,Italien,Süd,Südeuropa,15,Moro III,DC,1966-02-23,1968-06-24,majority,386,630,61.3,NA
+ITA,Italien,Süd,Südeuropa,15,Leone II,DC,1968-06-24,1968-12-12,minority,266,630,42.2,https://en.wikipedia.org/wiki/Second_Leone_government
+ITA,Italien,Süd,Südeuropa,15,Rumor I,DC,1968-12-12,1969-08-05,majority,366,630,58.1,NA
+ITA,Italien,Süd,Südeuropa,15,Rumor II,DC,1969-08-05,1970-03-27,minority,266,630,42.2,NA
+ITA,Italien,Süd,Südeuropa,15,Rumor III,DC,1970-03-27,1970-08-06,majority,366,630,58.1,NA
+ITA,Italien,Süd,Südeuropa,15,Colombo,DC,1970-08-06,1972-02-17,majority,366,630,58.1,NA
+ITA,Italien,Süd,Südeuropa,15,Andreotti I,DC,1972-02-17,1972-07-26,caretaker,266,630,42.2,NA
+ITA,Italien,Süd,Südeuropa,15,Andreotti II,DC,1972-07-26,1973-07-07,majority,315,630,50,NA
+ITA,Italien,Süd,Südeuropa,15,Rumor IV,DC,1973-07-07,1974-03-14,majority,371,630,58.9,NA
+ITA,Italien,Süd,Südeuropa,15,Rumor V,DC,1974-03-14,1974-11-23,majority,356,630,56.5,NA
+ITA,Italien,Süd,Südeuropa,15,Moro IV,DC,1974-11-23,1976-02-12,minority,281,630,44.6,https://en.wikipedia.org/wiki/Moro_IV_Cabinet
+ITA,Italien,Süd,Südeuropa,15,Moro V,DC,1976-02-12,1976-07-29,minority,266,630,42.2,https://en.wikipedia.org/wiki/Moro_V_Cabinet
+ITA,Italien,Süd,Südeuropa,15,Andreotti III,DC,1976-07-29,1978-03-11,minority,262,630,41.6,https://en.wikipedia.org/wiki/Third_Andreotti_government
+ITA,Italien,Süd,Südeuropa,15,Andreotti IV,DC,1978-03-11,1979-03-20,minority,262,630,41.6,https://de.wikipedia.org/wiki/Kabinett_Andreotti_IV
+ITA,Italien,Süd,Südeuropa,15,Andreotti V,DC,1979-03-20,1979-08-04,minority,291,630,46.2,https://de.wikipedia.org/wiki/Kabinett_Andreotti_V
+ITA,Italien,Süd,Südeuropa,15,Cossiga I,DC,1979-08-04,1980-04-04,minority,291,630,46.2,NA
+ITA,Italien,Süd,Südeuropa,15,Cossiga II,DC,1980-04-04,1980-10-18,majority,340,630,54,NA
+ITA,Italien,Süd,Südeuropa,15,Forlani,DC,1980-10-18,1981-06-28,majority,360,630,57.1,NA
+ITA,Italien,Süd,Südeuropa,15,Spadolini I,PRI,1981-06-28,1982-08-23,majority,369,630,58.6,NA
+ITA,Italien,Süd,Südeuropa,15,Spadolini II,PRI,1982-08-23,1982-12-01,majority,369,630,58.6,NA
+ITA,Italien,Süd,Südeuropa,15,Fanfani V,DC,1982-12-01,1983-08-04,majority,353,630,56,NA
+ITA,Italien,Süd,Südeuropa,15,Craxi I,PSI,1983-08-04,1986-08-01,majority,366,630,58.1,NA
+ITA,Italien,Süd,Südeuropa,15,Craxi II,PSI,1986-08-01,1987-04-17,majority,366,630,58.1,NA
+ITA,Italien,Süd,Südeuropa,15,Fanfani VI,DC,1987-04-17,1987-07-28,minority,225,630,35.7,https://en.wikipedia.org/wiki/Fanfani_V_Cabinet
+ITA,Italien,Süd,Südeuropa,15,Goria,DC,1987-07-28,1988-04-13,majority,377,630,59.8,NA
+ITA,Italien,Süd,Südeuropa,15,De Mita,DC,1988-04-13,1989-07-23,majority,377,630,59.8,NA
+ITA,Italien,Süd,Südeuropa,15,Andreotti VI,DC,1989-07-23,1991-04-13,majority,377,630,59.8,NA
+ITA,Italien,Süd,Südeuropa,15,Andreotti VII,DC,1991-04-13,1992-06-28,majority,356,630,56.5,NA
+ITA,Italien,Süd,Südeuropa,15,Amato I,PSI,1992-06-28,1993-04-29,majority,331,630,52.5,NA
+ITA,Italien,Süd,Südeuropa,15,Ciampi,PC,1993-04-29,1994-05-11,majority,331,630,52.5,NA
+ITA,Italien,Süd,Südeuropa,15,Berlusconi I,FI-PdL,1994-05-11,1995-01-17,majority,358,630,56.8,NA
+ITA,Italien,Süd,Südeuropa,15,Dini I,PC,1995-01-17,1996-01-11,caretaker,0,630,0,NA
+ITA,Italien,Süd,Südeuropa,15,Dini II,PC,1996-01-11,1996-05-18,caretaker,0,630,0,NA
+ITA,Italien,Süd,Südeuropa,15,Prodi I,PpP,1996-05-18,1998-10-21,minority,288,630,45.7,https://de.wikipedia.org/wiki/Kabinett_Prodi_I
+ITA,Italien,Süd,Südeuropa,15,D'Alema I,DS,1998-10-21,1999-12-21,majority,326,630,51.7,NA
+ITA,Italien,Süd,Südeuropa,15,D'Alema II,DS,1999-12-21,2000-04-28,minority,295,630,46.8,NA
+ITA,Italien,Süd,Südeuropa,15,Amato II,PC,2000-04-28,2001-06-11,minority,295,630,46.8,https://de.wikipedia.org/wiki/Kabinett_Amato_II
+ITA,Italien,Süd,Südeuropa,15,Berlusconi II,FI-PdL,2001-06-11,2005-05-28,majority,363,630,57.6,NA
+ITA,Italien,Süd,Südeuropa,15,Berlusconi III,FI-PdL,2005-05-28,2006-05-17,majority,366,630,58.1,NA
+ITA,Italien,Süd,Südeuropa,15,Prodi II,CeS,2006-05-17,2008-05-08,majority,337,630,53.5,NA
+ITA,Italien,Süd,Südeuropa,15,Berlusconi IV,FI-PdL,2008-05-08,2011-11-16,majority,336,630,53.3,NA
+ITA,Italien,Süd,Südeuropa,15,Monti,PC,2011-11-16,2013-04-27,caretaker,0,630,0,NA
+ITA,Italien,Süd,Südeuropa,15,Letta I,PD,2013-04-27,2013-11-18,majority,442,630,70.2,NA
+ITA,Italien,Süd,Südeuropa,15,Letta II,PD,2013-11-18,2014-02-22,majority,373,630,59.2,NA
+ITA,Italien,Süd,Südeuropa,15,Renzi,PD,2014-02-22,2016-12-12,majority,373,630,59.2,NA
+ITA,Italien,Süd,Südeuropa,15,Gentiloni,PD,2016-12-12,2018-06-01,majority,334,630,53,NA
+ITA,Italien,Süd,Südeuropa,15,Conte I,PC,2018-06-01,2019-09-05,majority,351,630,55.7,NA
+ITA,Italien,Süd,Südeuropa,15,Conte II,PC,2019-09-05,2021-02-13,majority,353,630,56,NA
+ITA,Italien,Süd,Südeuropa,15,Draghi I,PC,2021-02-13,2022-07-21,caretaker,583,630,92.5,NA
+ITA,Italien,Süd,Südeuropa,15,Draghi II,PC,2022-07-21,2022-10-22,caretaker,303,630,48.1,NA
+ITA,Italien,Süd,Südeuropa,15,Meloni,FdI,2022-10-22,2025-01-01,majority,228,400,57,NA
+ITA,Italien,Süd,Südeuropa,15,Meloni,FdI+Lega+FI,2025-01-01,2027-01-01,majority,229,400,57.3,NA
+ESP,Spanien,Süd,Südeuropa,16,Suarez I,UCD,1977-07-04,1979-04-05,minority,166,350,47.4,https://de.wikipedia.org/wiki/Kabinett_Su%C3%A1rez_II
+ESP,Spanien,Süd,Südeuropa,16,Suarez II,UCD,1979-04-05,1981-02-26,minority,168,350,48,https://de.wikipedia.org/wiki/Kabinett_Su%C3%A1rez_III
+ESP,Spanien,Süd,Südeuropa,16,Calvo-Sotelo,UCD,1981-02-26,1982-12-02,minority,168,350,48,https://de.wikipedia.org/wiki/Kabinett_Calvo-Sotelo
+ESP,Spanien,Süd,Südeuropa,16,Gonzalez I,PSOE,1982-12-02,1986-07-25,majority,202,350,57.7,NA
+ESP,Spanien,Süd,Südeuropa,16,Gonzalez II,PSOE,1986-07-25,1989-12-05,majority,184,350,52.6,NA
+ESP,Spanien,Süd,Südeuropa,16,Gonzalez III,PSOE,1989-12-05,1993-07-09,majority,175,350,50,NA
+ESP,Spanien,Süd,Südeuropa,16,Gonzalez IV,PSOE,1993-07-09,1996-05-05,minority,159,350,45.4,https://de.wikipedia.org/wiki/Kabinett_Gonz%C3%A1lez_IV
+ESP,Spanien,Süd,Südeuropa,16,Aznar I,AP-P,1996-05-05,2000-04-26,minority,156,350,44.6,https://en.wikipedia.org/wiki/Aznar_I_Government
+ESP,Spanien,Süd,Südeuropa,16,Aznar II,AP-P,2000-04-26,2004-04-17,majority,183,350,52.3,NA
+ESP,Spanien,Süd,Südeuropa,16,Zapatero I,PSOE,2004-04-17,2008-04-12,minority,164,350,46.9,https://de.wikipedia.org/wiki/Kabinett_Zapatero_I
+ESP,Spanien,Süd,Südeuropa,16,Zapatero II,PSOE,2008-04-12,2011-12-21,minority,169,350,48.3,https://de.wikipedia.org/wiki/Kabinett_Zapatero_II
+ESP,Spanien,Süd,Südeuropa,16,Rajoy I,AP-P,2011-12-21,2015-12-20,majority,186,350,53.1,NA
+ESP,Spanien,Süd,Südeuropa,16,Rajoy II,AP-P,2015-12-20,2016-06-26,caretaker,123,350,35.1,NA
+ESP,Spanien,Süd,Südeuropa,16,Rajoy III,AP-P,2016-06-26,2016-10-29,caretaker,137,350,39.1,NA
+ESP,Spanien,Süd,Südeuropa,16,Rajoy IV,AP-P,2016-10-29,2018-06-02,minority,137,350,39.1,https://en.wikipedia.org/wiki/Second_government_of_Mariano_Rajoy
+ESP,Spanien,Süd,Südeuropa,16,Sanchez I,PSOE,2018-06-02,2019-04-28,minority,85,350,24.3,https://de.wikipedia.org/wiki/Kabinett_S%C3%A1nchez_I
+ESP,Spanien,Süd,Südeuropa,16,Sanchez II,PSOE,2019-04-28,2020-01-07,caretaker,123,350,35.1,NA
+ESP,Spanien,Süd,Südeuropa,16,Sanchez III,PSOE,2020-01-07,2025-01-01,minority,129,350,36.9,https://en.wikipedia.org/wiki/Second_government_of_Pedro_S%C3%A1nchez
+ESP,Spanien,Süd,Südeuropa,16,Sánchez III,PSOE+Sumar,2025-01-01,2027-01-01,minority,148,350,42.3,NA
+PRT,Portugal,Süd,Südeuropa,17,Pinheiro de Azevedo,none,1975-09-19,1976-07-23,caretaker,0,250,0,NA
+PRT,Portugal,Süd,Südeuropa,17,Soares I,PS,1976-07-23,1978-01-23,minority,107,263,40.7,https://de.wikipedia.org/wiki/Kabinett_Soares_I
+PRT,Portugal,Süd,Südeuropa,17,Soares II,PS,1978-01-23,1978-08-29,majority,149,263,56.7,NA
+PRT,Portugal,Süd,Südeuropa,17,Nobre da Costa,none,1978-08-29,1978-11-22,caretaker,0,263,0,NA
+PRT,Portugal,Süd,Südeuropa,17,Mota Pinto,PSD,1978-11-22,1979-07-07,caretaker,73,263,27.8,NA
+PRT,Portugal,Süd,Südeuropa,17,Pintassilgo,PS,1979-07-07,1980-01-03,caretaker,107,263,40.7,NA
+PRT,Portugal,Süd,Südeuropa,17,Carneiro I,PSD,1980-01-03,1980-10-05,minority,123,250,49.2,https://de.wikipedia.org/wiki/Kabinett_S%C3%A1_Carneiro
+PRT,Portugal,Süd,Südeuropa,17,Carneiro II,CDS-PP,1980-10-05,1981-01-09,majority,134,250,53.6,NA
+PRT,Portugal,Süd,Südeuropa,17,Balsemao I,PSD,1981-01-09,1981-09-04,majority,134,250,53.6,NA
+PRT,Portugal,Süd,Südeuropa,17,Balsemao II,PSD,1981-09-04,1983-06-09,majority,134,250,53.6,NA
+PRT,Portugal,Süd,Südeuropa,17,Soares III,PS,1983-06-09,1985-06-14,majority,176,250,70.4,NA
+PRT,Portugal,Süd,Südeuropa,17,Soares IV,PS,1985-06-14,1985-10-31,caretaker,101,250,40.4,NA
+PRT,Portugal,Süd,Südeuropa,17,Silva I,PSD,1985-10-31,1987-08-17,minority,88,250,35.2,https://en.wikipedia.org/wiki/X_Constitutional_Government_of_Portugal
+PRT,Portugal,Süd,Südeuropa,17,Silva II,PSD,1987-08-17,1991-10-31,majority,148,250,59.2,NA
+PRT,Portugal,Süd,Südeuropa,17,Silva III,PSD,1991-10-31,1995-10-28,majority,135,230,58.7,NA
+PRT,Portugal,Süd,Südeuropa,17,Guterres I,PS,1995-10-28,1999-10-25,minority,112,230,48.7,https://de.wikipedia.org/wiki/Kabinett_Guterres_I
+PRT,Portugal,Süd,Südeuropa,17,Guterres II,PS,1999-10-25,2002-04-06,majority,115,230,50,NA
+PRT,Portugal,Süd,Südeuropa,17,Barroso,PSD,2002-04-06,2004-07-23,majority,119,230,51.7,NA
+PRT,Portugal,Süd,Südeuropa,17,Santana Lopes,PSD,2004-07-23,2005-03-12,majority,119,230,51.7,NA
+PRT,Portugal,Süd,Südeuropa,17,Socrates I,PS,2005-03-12,2009-10-26,majority,121,230,52.6,NA
+PRT,Portugal,Süd,Südeuropa,17,Socrates II,PS,2009-10-26,2011-06-15,minority,97,230,42.2,https://de.wikipedia.org/wiki/Kabinett_S%C3%B3crates_II
+PRT,Portugal,Süd,Südeuropa,17,Passos Coelho I,PSD,2011-06-15,2015-10-30,majority,132,230,57.4,NA
+PRT,Portugal,Süd,Südeuropa,17,Passos Coelho II,PSD,2015-10-30,2015-11-26,minority,107,230,46.5,NA
+PRT,Portugal,Süd,Südeuropa,17,Costa I,PS,2015-11-26,2019-10-26,minority,86,230,37.4,https://en.wikipedia.org/wiki/XXI_Constitutional_Government_of_Portugal
+PRT,Portugal,Süd,Südeuropa,17,Costa II,PS,2019-10-26,2022-03-30,minority,108,230,47,https://en.wikipedia.org/wiki/XXII_Constitutional_Government_of_Portugal
+PRT,Portugal,Süd,Südeuropa,17,Costa III,PS,2022-03-30,2025-01-01,majority,120,230,52.2,NA
+PRT,Portugal,Süd,Südeuropa,17,Montenegro II,AD (PSD+CDS+PPM+PPD),2025-01-01,2027-01-01,minority,91,230,39.6,NA
+DEU,Deutschland,West,Westeuropa,18,Adenauer I,CDU+CSU,1949-09-20,1953-10-20,majority,208,402,51.7,NA
+DEU,Deutschland,West,Westeuropa,18,Adenauer II,CDU+CSU,1953-10-20,1955-07-15,majority,333,487,68.4,NA
+DEU,Deutschland,West,Westeuropa,18,Adenauer III,CDU+CSU,1955-07-15,1956-02-24,majority,315,487,64.7,NA
+DEU,Deutschland,West,Westeuropa,18,Adenauer IV,CDU+CSU,1956-02-24,1957-10-24,majority,279,487,57.3,NA
+DEU,Deutschland,West,Westeuropa,18,Adenauer V,CDU+CSU,1957-10-24,1960-07-01,majority,287,497,57.7,NA
+DEU,Deutschland,West,Westeuropa,18,Adenauer VI,CDU+CSU,1960-07-01,1961-11-14,majority,270,497,54.3,NA
+DEU,Deutschland,West,Westeuropa,18,Adenauer VII,CDU+CSU,1961-11-14,1963-10-16,majority,309,499,61.9,NA
+DEU,Deutschland,West,Westeuropa,18,Erhard I,CDU+CSU,1963-10-16,1965-10-26,majority,309,499,61.9,NA
+DEU,Deutschland,West,Westeuropa,18,Erhard II,CDU+CSU,1965-10-26,1966-12-01,majority,294,496,59.3,NA
+DEU,Deutschland,West,Westeuropa,18,Kiesinger,CDU+CSU,1966-12-01,1969-10-22,majority,447,496,90.1,NA
+DEU,Deutschland,West,Westeuropa,18,Brandt I,SPD,1969-10-22,1972-12-15,majority,254,496,51.2,NA
+DEU,Deutschland,West,Westeuropa,18,Brandt II,SPD,1972-12-15,1974-05-16,majority,271,496,54.6,NA
+DEU,Deutschland,West,Westeuropa,18,Schmidt I,SPD,1974-05-16,1976-12-15,majority,271,496,54.6,NA
+DEU,Deutschland,West,Westeuropa,18,Schmidt II,SPD,1976-12-15,1980-11-05,majority,253,496,51,NA
+DEU,Deutschland,West,Westeuropa,18,Schmidt III,SPD,1980-11-05,1982-10-01,majority,271,497,54.5,NA
+DEU,Deutschland,West,Westeuropa,18,Kohl I,CDU+CSU,1982-10-01,1983-03-30,majority,279,497,56.1,NA
+DEU,Deutschland,West,Westeuropa,18,Kohl II,CDU+CSU,1983-03-30,1987-03-11,majority,278,498,55.8,NA
+DEU,Deutschland,West,Westeuropa,18,Kohl III,CDU+CSU,1987-03-11,1991-01-18,majority,269,497,54.1,NA
+DEU,Deutschland,West,Westeuropa,18,Kohl IV,CDU+CSU,1991-01-18,1994-11-17,majority,398,662,60.1,NA
+DEU,Deutschland,West,Westeuropa,18,Kohl V,CDU+CSU,1994-11-17,1998-10-27,majority,341,672,50.7,NA
+DEU,Deutschland,West,Westeuropa,18,Schroeder I,SPD,1998-10-27,2002-10-22,majority,345,669,51.6,NA
+DEU,Deutschland,West,Westeuropa,18,Schroeder II,SPD,2002-10-22,2005-11-22,majority,306,603,50.7,NA
+DEU,Deutschland,West,Westeuropa,18,Merkel I,CDU+CSU,2005-11-22,2009-10-28,majority,448,614,73,NA
+DEU,Deutschland,West,Westeuropa,18,Merkel II,CDU+CSU,2009-10-28,2013-12-17,majority,332,622,53.4,NA
+DEU,Deutschland,West,Westeuropa,18,Merkel III,CDU+CSU,2013-12-17,2017-09-24,majority,504,631,79.9,NA
+DEU,Deutschland,West,Westeuropa,18,Merkel IV,CDU+CSU,2017-09-24,2018-03-14,caretaker,399,709,56.3,NA
+DEU,Deutschland,West,Westeuropa,18,Merkel V,CDU+CSU,2018-03-14,2021-12-08,majority,399,709,56.3,NA
+DEU,Deutschland,West,Westeuropa,18,Scholz,SPD,2021-12-08,2025-01-01,majority,416,736,56.5,NA
+DEU,Deutschland,West,Westeuropa,18,Merz I,CDU/CSU+SPD,2025-01-01,2027-01-01,majority,383,736,52.1,NA
+AUT,Österreich,West,Westeuropa,19,Renner IV,OVP,1945-04-27,1945-12-04,caretaker,138,165,83.6,NA
+AUT,Österreich,West,Westeuropa,19,Figl I,OVP,1945-12-04,1947-11-20,majority,165,165,100,NA
+AUT,Österreich,West,Westeuropa,19,Figl II,OVP,1947-11-20,1949-11-08,majority,161,165,97.6,NA
+AUT,Österreich,West,Westeuropa,19,Figl III,OVP,1949-11-08,1952-10-28,majority,144,165,87.3,NA
+AUT,Österreich,West,Westeuropa,19,Figl IV,OVP,1952-10-28,1953-04-02,caretaker,144,165,87.3,NA
+AUT,Österreich,West,Westeuropa,19,Raab I,OVP,1953-04-02,1956-06-29,majority,147,165,89.1,NA
+AUT,Österreich,West,Westeuropa,19,Raab II,OVP,1956-06-29,1959-07-16,majority,156,165,94.5,NA
+AUT,Österreich,West,Westeuropa,19,Raab III,OVP,1959-07-16,1960-11-03,majority,157,165,95.2,NA
+AUT,Österreich,West,Westeuropa,19,Raab IV,OVP,1960-11-03,1961-04-11,majority,157,165,95.2,NA
+AUT,Österreich,West,Westeuropa,19,Gorbach I,OVP,1961-04-11,1962-11-18,majority,157,165,95.2,NA
+AUT,Österreich,West,Westeuropa,19,Gorbach II,OVP,1962-11-18,1963-03-27,caretaker,157,165,95.2,NA
+AUT,Österreich,West,Westeuropa,19,Gorbach III,OVP,1963-03-27,1964-04-02,majority,157,165,95.2,NA
+AUT,Österreich,West,Westeuropa,19,Klaus I,OVP,1964-04-02,1965-10-25,majority,157,165,95.2,NA
+AUT,Österreich,West,Westeuropa,19,Klaus II,OVP,1965-10-25,1966-04-19,caretaker,156,165,94.5,NA
+AUT,Österreich,West,Westeuropa,19,Klaus III,OVP,1966-04-19,1970-04-21,majority,85,165,51.5,NA
+AUT,Österreich,West,Westeuropa,19,Kreisky I,SPO,1970-04-21,1971-11-04,minority,81,165,49.1,https://de.wikipedia.org/wiki/Bundesregierung_Kreisky_I
+AUT,Österreich,West,Westeuropa,19,Kreisky II,SPO,1971-11-04,1975-10-28,majority,93,183,50.8,NA
+AUT,Österreich,West,Westeuropa,19,Kreisky III,SPO,1975-10-28,1979-06-05,majority,93,183,50.8,NA
+AUT,Österreich,West,Westeuropa,19,Kreisky IV,SPO,1979-06-05,1983-05-24,majority,95,183,51.9,NA
+AUT,Österreich,West,Westeuropa,19,Sinowatz,SPO,1983-05-24,1986-06-16,majority,102,183,55.7,NA
+AUT,Österreich,West,Westeuropa,19,Vranitzky I,SPO,1986-06-16,1987-01-21,majority,102,183,55.7,NA
+AUT,Österreich,West,Westeuropa,19,Vranitzky II,SPO,1987-01-21,1990-12-17,majority,157,183,85.8,NA
+AUT,Österreich,West,Westeuropa,19,Vranitzky III,SPO,1990-12-17,1994-11-29,majority,140,183,76.5,NA
+AUT,Österreich,West,Westeuropa,19,Vranitzky IV,SPO,1994-11-29,1996-03-12,majority,117,183,63.9,NA
+AUT,Österreich,West,Westeuropa,19,Vranitzky V,SPO,1996-03-12,1997-01-28,majority,123,183,67.2,NA
+AUT,Österreich,West,Westeuropa,19,Klima I,SPO,1997-01-28,1999-10-03,majority,123,183,67.2,NA
+AUT,Österreich,West,Westeuropa,19,Klima II,SPO,1999-10-03,2000-02-04,caretaker,117,183,63.9,NA
+AUT,Österreich,West,Westeuropa,19,Schuessel I,OVP,2000-02-04,2002-11-24,majority,104,183,56.8,NA
+AUT,Österreich,West,Westeuropa,19,Schuessel II,OVP,2002-11-24,2003-02-28,caretaker,97,183,53,NA
+AUT,Österreich,West,Westeuropa,19,Schuessel III,OVP,2003-02-28,2005-04-05,majority,97,183,53,NA
+AUT,Österreich,West,Westeuropa,19,Schuessel IV,OVP,2005-04-05,2007-01-11,minority,91,183,49.7,https://de.wikipedia.org/wiki/Bundesregierung_Sch%C3%BCssel_II
+AUT,Österreich,West,Westeuropa,19,Gusenbauer,SPO,2007-01-11,2008-12-02,majority,134,183,73.2,NA
+AUT,Österreich,West,Westeuropa,19,Faymann I,SPO,2008-12-02,2013-12-16,majority,108,183,59,NA
+AUT,Österreich,West,Westeuropa,19,Faymann II,SPO,2013-12-16,2016-05-17,majority,99,183,54.1,NA
+AUT,Österreich,West,Westeuropa,19,Kern,SPO,2016-05-17,2017-12-18,majority,99,183,54.1,NA
+AUT,Österreich,West,Westeuropa,19,Kurz I,OVP,2017-12-18,2019-06-03,majority,113,183,61.7,NA
+AUT,Österreich,West,Westeuropa,19,Bierlein I,none,2019-06-03,2019-09-29,caretaker,0,183,0,NA
+AUT,Österreich,West,Westeuropa,19,Bierlein II,none,2019-09-29,2020-01-07,caretaker,0,183,0,NA
+AUT,Österreich,West,Westeuropa,19,Kurz II,OVP,2020-01-07,2021-10-11,majority,97,183,53,NA
+AUT,Österreich,West,Westeuropa,19,Schallenberg,OVP,2021-10-11,2021-12-06,majority,97,183,53,NA
+AUT,Österreich,West,Westeuropa,19,Nehammer,OVP,2021-12-06,2025-01-01,majority,97,183,53,NA
+AUT,Österreich,West,Westeuropa,19,Stocker I (Arizona coalition),ÖVP+SPÖ+NEOS,2025-01-01,2027-01-01,majority,110,183,60.1,NA
+CHE,Schweiz,West,Westeuropa,20,Bundesrat 1943,NA,1943-12-15,1947-12-11,majority,168,194,86.6,NA
+CHE,Schweiz,West,Westeuropa,20,Bundesrat 1947,NA,1947-12-11,1951-12-13,majority,165,194,85.1,NA
+CHE,Schweiz,West,Westeuropa,20,Bundesrat 1951,NA,1951-12-13,1955-12-15,majority,171,196,87.2,NA
+CHE,Schweiz,West,Westeuropa,20,Bundesrat 1955,NA,1955-12-15,1959-12-17,majority,119,196,60.7,NA
+CHE,Schweiz,West,Westeuropa,20,Bundesrat 1959,NA,1959-12-17,1963-12-12,majority,172,196,87.8,NA
+CHE,Schweiz,West,Westeuropa,20,Bundesrat 1963,NA,1963-12-12,1967-12-14,majority,174,200,87,NA
+CHE,Schweiz,West,Westeuropa,20,Bundesrat 1967,NA,1967-12-14,1971-12-08,majority,165,200,82.5,NA
+CHE,Schweiz,West,Westeuropa,20,Bundesrat 1971,NA,1971-12-08,1975-12-10,majority,162,200,81,NA
+CHE,Schweiz,West,Westeuropa,20,Bundesrat 1975,NA,1975-12-10,1979-12-05,majority,169,200,84.5,NA
+CHE,Schweiz,West,Westeuropa,20,Bundesrat 1979,NA,1979-12-05,1983-12-07,majority,169,200,84.5,NA
+CHE,Schweiz,West,Westeuropa,20,Bundesrat 1983,NA,1983-12-07,1987-12-09,majority,166,200,83,NA
+CHE,Schweiz,West,Westeuropa,20,Bundesrat 1987,NA,1987-12-09,1991-12-04,majority,159,200,79.5,NA
+CHE,Schweiz,West,Westeuropa,20,Bundesrat 1991,NA,1991-12-04,1995-12-13,majority,145,200,72.5,NA
+CHE,Schweiz,West,Westeuropa,20,Bundesrat 1995,NA,1995-12-13,1999-12-15,majority,162,200,81,NA
+CHE,Schweiz,West,Westeuropa,20,Bundesrat 1999,NA,1999-12-15,2003-12-10,majority,173,200,86.5,NA
+CHE,Schweiz,West,Westeuropa,20,Bundesrat 2003,NA,2003-12-10,2007-12-12,majority,171,200,85.5,NA
+CHE,Schweiz,West,Westeuropa,20,Bundesrat 2007,NA,2007-12-12,2008-12-10,majority,105,200,52.5,NA
+CHE,Schweiz,West,Westeuropa,20,Bundesrat 2008,NA,2008-12-10,2011-12-14,majority,167,200,83.5,NA
+CHE,Schweiz,West,Westeuropa,20,Bundesrat 2011,NA,2011-12-14,2015-12-09,majority,167,200,83.5,NA
+CHE,Schweiz,West,Westeuropa,20,Bundesrat 2015,NA,2015-12-09,2019-12-11,majority,168,200,84,NA
+CHE,Schweiz,West,Westeuropa,20,Bundesrat 2019,NA,2019-12-11,2025-01-01,majority,146,200,73,NA
+CHE,Schweiz,West,Westeuropa,20,Federal Council 2025,SVP+SP+FDP+Die Mitte,2025-01-01,2026-01-01,majority,112,200,56,NA
+CHE,Schweiz,West,Westeuropa,20,Federal Council 2026,SVP+SP+FDP+Die Mitte,2026-01-01,2027-01-01,majority,112,200,56,NA
+FRA,Frankreich,West,Westeuropa,21,de Gaulle I,none,1944-11-10,1945-11-21,caretaker,330,608,54.3,NA
+FRA,Frankreich,West,Westeuropa,21,de Gaulle II,none,1945-11-21,1946-01-26,caretaker,460,522,88.1,NA
+FRA,Frankreich,West,Westeuropa,21,Gouin,PS,1946-01-26,1946-06-24,caretaker,423,522,81,NA
+FRA,Frankreich,West,Westeuropa,21,Bidault I,MRP,1946-06-24,1946-12-16,caretaker,460,522,88.1,NA
+FRA,Frankreich,West,Westeuropa,21,Blum,PS,1946-12-16,1947-01-22,minority,90,544,16.5,NA
+FRA,Frankreich,West,Westeuropa,21,Ramadier I,PS,1947-01-22,1947-11-24,majority,539,544,99.1,NA
+FRA,Frankreich,West,Westeuropa,21,Schuman I,MRP,1947-11-24,1948-07-27,majority,346,544,63.6,NA
+FRA,Frankreich,West,Westeuropa,21,Marie,PR,1948-07-27,1948-08-31,majority,389,544,71.5,NA
+FRA,Frankreich,West,Westeuropa,21,Schuman II,MRP,1948-08-31,1948-09-10,majority,346,544,63.6,NA
+FRA,Frankreich,West,Westeuropa,21,Queuille I,RGR,1948-09-10,1949-10-28,majority,346,544,63.6,NA
+FRA,Frankreich,West,Westeuropa,21,Bidault II,MRP,1949-10-28,1950-02-02,majority,416,544,76.5,NA
+FRA,Frankreich,West,Westeuropa,21,Bidault III,MRP,1950-02-02,1950-07-02,majority,311,544,57.2,NA
+FRA,Frankreich,West,Westeuropa,21,Queuille II,PR,1950-07-02,1950-07-12,majority,311,544,57.2,NA
+FRA,Frankreich,West,Westeuropa,21,Pleven I,UDSR,1950-07-12,1951-03-10,majority,416,544,76.5,NA
+FRA,Frankreich,West,Westeuropa,21,Queuille III,PR,1951-03-10,1951-08-11,majority,416,544,76.5,NA
+FRA,Frankreich,West,Westeuropa,21,Pleven II,UDSR,1951-08-11,1952-01-20,majority,273,544,50.2,NA
+FRA,Frankreich,West,Westeuropa,21,Faure I,PR,1952-01-20,1952-03-08,majority,273,544,50.2,NA
+FRA,Frankreich,West,Westeuropa,21,Pinay,CNIP,1952-03-08,1953-01-07,majority,273,544,50.2,NA
+FRA,Frankreich,West,Westeuropa,21,Mayer,PR,1953-01-07,1953-06-28,majority,300,544,55.1,NA
+FRA,Frankreich,West,Westeuropa,21,Laniel,CNIP,1953-06-28,1954-06-19,majority,393,544,72.2,NA
+FRA,Frankreich,West,Westeuropa,21,Mendes-France,PR,1954-06-19,1955-02-23,majority,366,544,67.3,NA
+FRA,Frankreich,West,Westeuropa,21,Faure II,PR,1955-02-23,1956-01-31,majority,366,544,67.3,NA
+FRA,Frankreich,West,Westeuropa,21,Mollet,PS,1956-01-31,1957-06-13,minority,161,544,29.6,https://de.wikipedia.org/wiki/Kabinett_Mollet
+FRA,Frankreich,West,Westeuropa,21,Bourges-Maunoury,PR,1957-06-13,1957-11-05,minority,174,544,32,https://de.wikipedia.org/wiki/Kabinett_Bourg%C3%A8s-Maunoury
+FRA,Frankreich,West,Westeuropa,21,Gaillard,PR,1957-11-05,1958-05-12,majority,368,544,67.6,NA
+FRA,Frankreich,West,Westeuropa,21,Pflimlin,MRP,1958-05-12,1958-06-02,majority,346,544,63.6,NA
+FRA,Frankreich,West,Westeuropa,21,de Gaulle III,none,1958-06-02,1959-01-08,caretaker,361,544,66.4,NA
+FRA,Frankreich,West,Westeuropa,21,Debre,G,1959-01-08,1962-04-15,majority,387,465,83.2,NA
+FRA,Frankreich,West,Westeuropa,21,Pompidou I,none,1962-04-15,1962-12-06,majority,423,465,91,NA
+FRA,Frankreich,West,Westeuropa,21,Pompidou II,none,1962-12-06,1966-01-09,majority,281,465,60.4,NA
+FRA,Frankreich,West,Westeuropa,21,Pompidou III,none,1966-01-09,1967-04-08,majority,281,465,60.4,NA
+FRA,Frankreich,West,Westeuropa,21,Pompidou IV,G,1967-04-08,1968-07-12,majority,241,470,51.3,NA
+FRA,Frankreich,West,Westeuropa,21,Murville,G,1968-07-12,1969-06-22,majority,354,470,75.3,NA
+FRA,Frankreich,West,Westeuropa,21,Chaban-Delmas,G,1969-06-22,1972-07-06,majority,387,470,82.3,NA
+FRA,Frankreich,West,Westeuropa,21,Messmer I,G,1972-07-06,1973-04-05,majority,354,470,75.3,NA
+FRA,Frankreich,West,Westeuropa,21,Messmer II,G,1973-04-05,1974-03-01,majority,268,473,56.7,NA
+FRA,Frankreich,West,Westeuropa,21,Messmer III,G,1974-03-01,1974-05-28,majority,268,473,56.7,NA
+FRA,Frankreich,West,Westeuropa,21,Chirac I,G,1974-05-28,1976-08-17,majority,272,473,57.5,NA
+FRA,Frankreich,West,Westeuropa,21,Barre I,none,1976-08-17,1978-03-31,majority,281,473,59.4,NA
+FRA,Frankreich,West,Westeuropa,21,Barre II,none,1978-03-31,1981-05-22,majority,292,474,61.6,NA
+FRA,Frankreich,West,Westeuropa,21,Mauroy I,PS,1981-05-22,1981-06-23,minority,113,474,23.8,NA
+FRA,Frankreich,West,Westeuropa,21,Mauroy II,PS,1981-06-23,1983-03-22,majority,325,474,68.6,NA
+FRA,Frankreich,West,Westeuropa,21,Mauroy III,PS,1983-03-22,1984-07-17,majority,329,474,69.4,NA
+FRA,Frankreich,West,Westeuropa,21,Fabius,PS,1984-07-17,1986-03-20,majority,285,474,60.1,NA
+FRA,Frankreich,West,Westeuropa,21,Chirac II,RPR,1986-03-20,1988-05-10,minority,274,556,49.3,https://de.wikipedia.org/wiki/Kabinett_Chirac_II
+FRA,Frankreich,West,Westeuropa,21,Rocard I,PS,1988-05-10,1988-06-23,minority,212,556,38.1,NA
+FRA,Frankreich,West,Westeuropa,21,Rocard II,PS,1988-06-23,1991-05-16,minority,260,555,46.8,https://de.wikipedia.org/wiki/Kabinett_Rocard_II
+FRA,Frankreich,West,Westeuropa,21,Cresson,PS,1991-05-16,1992-04-02,minority,275,555,49.5,https://de.wikipedia.org/wiki/Kabinett_Cresson
+FRA,Frankreich,West,Westeuropa,21,Beregovoy I,PS,1992-04-02,1993-03-29,minority,275,555,49.5,https://de.wikipedia.org/wiki/Kabinett_B%C3%A9r%C3%A9govoy
+FRA,Frankreich,West,Westeuropa,21,Balladur,RPR,1993-03-29,1995-05-17,majority,463,577,80.2,NA
+FRA,Frankreich,West,Westeuropa,21,Juppe I,RPR,1995-05-17,1995-11-07,majority,472,577,81.8,NA
+FRA,Frankreich,West,Westeuropa,21,Juppe II,RPR,1995-11-07,1997-06-02,majority,472,577,81.8,NA
+FRA,Frankreich,West,Westeuropa,21,Jospin,PS,1997-06-02,2002-05-07,majority,319,577,55.3,NA
+FRA,Frankreich,West,Westeuropa,21,Raffarin I,RPR,2002-05-07,2002-06-17,minority,223,577,38.6,NA
+FRA,Frankreich,West,Westeuropa,21,Raffarin II,UMP|LR,2002-06-17,2004-03-30,majority,384,577,66.6,NA
+FRA,Frankreich,West,Westeuropa,21,Raffarin III,UMP|LR,2004-03-30,2005-05-31,majority,394,577,68.3,NA
+FRA,Frankreich,West,Westeuropa,21,Villepin,UMP|LR,2005-05-31,2007-05-18,majority,394,577,68.3,NA
+FRA,Frankreich,West,Westeuropa,21,Fillon I,UMP|LR,2007-05-18,2007-06-18,majority,365,577,63.3,NA
+FRA,Frankreich,West,Westeuropa,21,Fillon II,UMP|LR,2007-06-18,2010-11-14,majority,335,577,58.1,NA
+FRA,Frankreich,West,Westeuropa,21,Fillon III,UMP|LR,2010-11-14,2012-05-15,majority,343,577,59.4,NA
+FRA,Frankreich,West,Westeuropa,21,Ayrault I,PS,2012-05-15,2012-06-18,minority,204,577,35.4,NA
+FRA,Frankreich,West,Westeuropa,21,Ayrault II,PS,2012-06-18,2014-03-31,majority,309,577,53.6,NA
+FRA,Frankreich,West,Westeuropa,21,Valls I,PS,2014-03-31,2014-08-26,majority,308,577,53.4,NA
+FRA,Frankreich,West,Westeuropa,21,Valls II,PS,2014-08-26,2016-02-11,majority,308,577,53.4,NA
+FRA,Frankreich,West,Westeuropa,21,Valls III,PS,2016-02-11,2016-12-06,majority,308,577,53.4,NA
+FRA,Frankreich,West,Westeuropa,21,Cazeneuve,PS,2016-12-06,2017-06-14,caretaker,308,577,53.4,NA
+FRA,Frankreich,West,Westeuropa,21,Philippe I,UMP|LR,2017-06-14,2017-06-21,minority,215,577,37.3,NA
+FRA,Frankreich,West,Westeuropa,21,Philippe II,UMP|LR,2017-06-21,2020-07-03,majority,465,577,80.6,NA
+FRA,Frankreich,West,Westeuropa,21,Castex,REM|R,2020-07-03,2022-05-20,majority,465,577,80.6,NA
+FRA,Frankreich,West,Westeuropa,21,Borne I,REM|R,2022-05-20,2022-06-19,majority,350,577,60.7,NA
+FRA,Frankreich,West,Westeuropa,21,Borne II,REM|R,2022-06-19,2025-01-01,minority,245,577,42.5,https://de.wikipedia.org/wiki/Kabinett_Borne
+FRA,Frankreich,West,Westeuropa,21,Lecornu,Renaissance+centrist allies,2025-01-01,2027-01-01,minority,190,577,32.9,NA
+LUX,Luxemburg,West,Westeuropa,22,Dupong I,PD,1940-05-10,1944-11-23,majority,43,55,78.2,NA
+LUX,Luxemburg,West,Westeuropa,22,Dupong II,CSV,1944-11-23,1945-11-14,caretaker,18,55,32.7,NA
+LUX,Luxemburg,West,Westeuropa,22,Dupong III,CSV,1945-11-14,1947-03-01,caretaker,50,51,98,NA
+LUX,Luxemburg,West,Westeuropa,22,Dupong IV,CSV,1947-03-01,1948-07-14,majority,34,51,66.7,NA
+LUX,Luxemburg,West,Westeuropa,22,Dupong V,CSV,1948-07-14,1951-07-03,majority,31,51,60.8,NA
+LUX,Luxemburg,West,Westeuropa,22,Dupong VI,CSV,1951-07-03,1953-12-29,majority,40,52,76.9,NA
+LUX,Luxemburg,West,Westeuropa,22,Bech IV,CSV,1953-12-29,1954-06-28,majority,40,52,76.9,NA
+LUX,Luxemburg,West,Westeuropa,22,Bech V,CSV,1954-06-28,1958-03-29,majority,43,52,82.7,NA
+LUX,Luxemburg,West,Westeuropa,22,Frieden,CSV,1958-03-29,1959-03-02,majority,43,52,82.7,NA
+LUX,Luxemburg,West,Westeuropa,22,Werner I,CSV,1959-03-02,1964-07-15,majority,32,52,61.5,NA
+LUX,Luxemburg,West,Westeuropa,22,Werner II,CSV,1964-07-15,1969-02-06,majority,43,56,76.8,NA
+LUX,Luxemburg,West,Westeuropa,22,Werner III,CSV,1969-02-06,1974-06-15,majority,32,56,57.1,NA
+LUX,Luxemburg,West,Westeuropa,22,Thorn,DP,1974-06-15,1979-07-16,majority,31,59,52.5,NA
+LUX,Luxemburg,West,Westeuropa,22,Werner IV,CSV,1979-07-16,1984-07-20,majority,39,59,66.1,NA
+LUX,Luxemburg,West,Westeuropa,22,Santer I,CSV,1984-07-20,1989-07-14,majority,46,64,71.9,NA
+LUX,Luxemburg,West,Westeuropa,22,Santer II,CSV,1989-07-14,1994-07-13,majority,40,60,66.7,NA
+LUX,Luxemburg,West,Westeuropa,22,Santer III,CSV,1994-07-13,1995-01-20,majority,38,60,63.3,NA
+LUX,Luxemburg,West,Westeuropa,22,Juncker I,CSV,1995-01-20,1999-08-07,majority,38,60,63.3,NA
+LUX,Luxemburg,West,Westeuropa,22,Juncker II,CSV,1999-08-07,2004-07-31,majority,34,60,56.7,NA
+LUX,Luxemburg,West,Westeuropa,22,Juncker III,CSV,2004-07-31,2009-07-23,majority,38,60,63.3,NA
+LUX,Luxemburg,West,Westeuropa,22,Juncker IV,CSV,2009-07-23,2013-07-11,majority,39,60,65,NA
+LUX,Luxemburg,West,Westeuropa,22,Juncker V,CSV,2013-07-11,2013-12-04,caretaker,39,60,65,NA
+LUX,Luxemburg,West,Westeuropa,22,Bettel I,DP,2013-12-04,2018-12-05,majority,32,60,53.3,NA
+LUX,Luxemburg,West,Westeuropa,22,Bettel II,DP,2018-12-05,2025-01-01,majority,31,60,51.7,NA
+LUX,Luxemburg,West,Westeuropa,22,Frieden,CSV+DP,2025-01-01,2027-01-01,majority,35,60,58.3,NA
+BEL,Belgien,West,Westeuropa,23,Pierlot III,KP-PC,1939-09-03,1944-09-26,majority,164,202,81.2,NA
+BEL,Belgien,West,Westeuropa,23,Pierlot IV,PSC-CVP,1944-09-26,1944-12-12,caretaker,42,202,20.8,NA
+BEL,Belgien,West,Westeuropa,23,Pierlot V,PSC-CVP,1944-12-12,1945-02-12,caretaker,33,202,16.3,NA
+BEL,Belgien,West,Westeuropa,23,Van Acker I,BSP-PSB,1945-02-12,1945-08-02,caretaker,42,202,20.8,NA
+BEL,Belgien,West,Westeuropa,23,Van Acker II,BSP-PSB,1945-08-02,1946-03-13,caretaker,42,202,20.8,NA
+BEL,Belgien,West,Westeuropa,23,Spaak II,BSP-PSB,1946-03-13,1946-03-31,minority,66,202,32.7,NA
+BEL,Belgien,West,Westeuropa,23,Van Acker III,BSP-PSB,1946-03-31,1946-08-03,majority,105,202,52,NA
+BEL,Belgien,West,Westeuropa,23,Huysmans,BSP-PSB,1946-08-03,1947-03-20,majority,105,202,52,NA
+BEL,Belgien,West,Westeuropa,23,Spaak III,BSP-PSB,1947-03-20,1948-11-26,majority,158,202,78.2,NA
+BEL,Belgien,West,Westeuropa,23,Spaak IV,BSP-PSB,1948-11-26,1949-08-11,majority,158,202,78.2,NA
+BEL,Belgien,West,Westeuropa,23,Eyskens G I,PSC-CVP,1949-08-11,1950-06-08,majority,134,212,63.2,NA
+BEL,Belgien,West,Westeuropa,23,Duvieusart,PSC-CVP,1950-06-08,1950-08-16,majority,108,212,50.9,NA
+BEL,Belgien,West,Westeuropa,23,Pholien,PSC-CVP,1950-08-16,1952-01-15,majority,108,212,50.9,NA
+BEL,Belgien,West,Westeuropa,23,Houtte,PSC-CVP,1952-01-15,1954-04-22,majority,108,212,50.9,NA
+BEL,Belgien,West,Westeuropa,23,Van Acker IV,BSP-PSB,1954-04-22,1958-06-23,majority,106,212,50,NA
+BEL,Belgien,West,Westeuropa,23,Eyskens G II,PSC-CVP,1958-06-23,1958-11-06,minority,104,212,49.1,https://nl.wikipedia.org/wiki/Regering-G._Eyskens_II
+BEL,Belgien,West,Westeuropa,23,Eyskens G III,PSC-CVP,1958-11-06,1961-04-25,majority,124,212,58.5,NA
+BEL,Belgien,West,Westeuropa,23,Lefevre,PSC-CVP,1961-04-25,1965-07-27,majority,180,212,84.9,NA
+BEL,Belgien,West,Westeuropa,23,Harmel,PSC-CVP,1965-07-27,1966-03-19,majority,141,212,66.5,NA
+BEL,Belgien,West,Westeuropa,23,Vanden Boeynants I,PSC-CVP,1966-03-19,1968-06-17,majority,125,212,59,NA
+BEL,Belgien,West,Westeuropa,23,Eyskens G IV,CVP|CD&V,1968-06-17,1972-01-21,majority,128,212,60.4,NA
+BEL,Belgien,West,Westeuropa,23,Eyskens G V,CVP|CD&V,1972-01-21,1973-01-26,majority,128,212,60.4,NA
+BEL,Belgien,West,Westeuropa,23,Leburton,BSP-PSB,1973-01-26,1974-04-25,majority,159,212,75,NA
+BEL,Belgien,West,Westeuropa,23,Tindemans I,CVP|CD&V,1974-04-25,1974-06-11,minority,102,212,48.1,NA
+BEL,Belgien,West,Westeuropa,23,Tindemans II,CVP|CD&V,1974-06-11,1977-03-06,majority,115,212,54.2,NA
+BEL,Belgien,West,Westeuropa,23,Tindemans III,CVP|CD&V,1977-03-06,1977-06-03,minority,102,212,48.1,NA
+BEL,Belgien,West,Westeuropa,23,Tindemans IV,CVP|CD&V,1977-06-03,1978-10-20,majority,172,212,81.1,NA
+BEL,Belgien,West,Westeuropa,23,Vanden Boeynants II,PSC-CDH,1978-10-20,1979-04-03,caretaker,172,212,81.1,NA
+BEL,Belgien,West,Westeuropa,23,Martens I,CVP|CD&V,1979-04-03,1980-01-23,majority,151,212,71.2,NA
+BEL,Belgien,West,Westeuropa,23,Martens II,CVP|CD&V,1980-01-23,1980-05-18,majority,140,212,66,NA
+BEL,Belgien,West,Westeuropa,23,Martens III,CVP|CD&V,1980-05-18,1980-10-22,majority,176,212,83,NA
+BEL,Belgien,West,Westeuropa,23,Martens IV,CVP|CD&V,1980-10-22,1981-04-06,majority,140,212,66,NA
+BEL,Belgien,West,Westeuropa,23,Eyskens M,CVP|CD&V,1981-04-06,1981-12-17,majority,140,212,66,NA
+BEL,Belgien,West,Westeuropa,23,Martens V,CVP|CD&V,1981-12-17,1985-11-28,majority,113,212,53.3,NA
+BEL,Belgien,West,Westeuropa,23,Martens VI,CVP|CD&V,1985-11-28,1987-10-21,majority,115,212,54.2,NA
+BEL,Belgien,West,Westeuropa,23,Martens VII,CVP|CD&V,1987-10-21,1988-05-09,caretaker,115,212,54.2,NA
+BEL,Belgien,West,Westeuropa,23,Martens VIII,CVP|CD&V,1988-05-09,1991-11-24,majority,150,212,70.8,NA
+BEL,Belgien,West,Westeuropa,23,Martens IX,CVP|CD&V,1991-11-24,1992-03-07,caretaker,120,212,56.6,NA
+BEL,Belgien,West,Westeuropa,23,Dehaene I,CVP|CD&V,1992-03-07,1995-06-23,majority,120,212,56.6,NA
+BEL,Belgien,West,Westeuropa,23,Dehaene II,CVP|CD&V,1995-06-23,1999-07-12,majority,82,150,54.7,NA
+BEL,Belgien,West,Westeuropa,23,Verhofstadt I,PVV|VLD,1999-07-12,2003-07-12,majority,94,150,62.7,NA
+BEL,Belgien,West,Westeuropa,23,Verhofstadt II,PVV|VLD,2003-07-12,2007-06-10,majority,97,150,64.7,NA
+BEL,Belgien,West,Westeuropa,23,Verhofstadt III,PVV|VLD,2007-06-10,2007-12-21,caretaker,75,150,50,NA
+BEL,Belgien,West,Westeuropa,23,Verhofstadt IV,PVV|VLD,2007-12-21,2008-03-20,caretaker,101,150,67.3,NA
+BEL,Belgien,West,Westeuropa,23,Leterme I,CD+NVA,2008-03-20,2008-12-30,majority,101,150,67.3,NA
+BEL,Belgien,West,Westeuropa,23,Rompuy,CVP|CD&V,2008-12-30,2009-11-25,majority,94,150,62.7,NA
+BEL,Belgien,West,Westeuropa,23,Leterme II,CVP|CD&V,2009-11-25,2010-06-13,majority,94,150,62.7,NA
+BEL,Belgien,West,Westeuropa,23,Leterme III,CVP|CD&V,2010-06-13,2011-12-06,caretaker,70,150,46.7,NA
+BEL,Belgien,West,Westeuropa,23,Di Rupo,PS,2011-12-06,2014-05-25,majority,93,150,62,NA
+BEL,Belgien,West,Westeuropa,23,Di Rupo II,PS,2014-05-25,2014-10-11,caretaker,97,150,64.7,NA
+BEL,Belgien,West,Westeuropa,23,Michel I,MR,2014-10-11,2018-12-09,majority,85,150,56.7,NA
+BEL,Belgien,West,Westeuropa,23,Michel II,MR,2018-12-09,2019-05-26,minority,52,150,34.7,NA
+BEL,Belgien,West,Westeuropa,23,Michel III,MR,2019-05-26,2019-10-27,minority,38,150,25.3,https://en.wikipedia.org/wiki/Michel_II_Government
+BEL,Belgien,West,Westeuropa,23,Wilmes I,MR,2019-10-27,2020-03-19,caretaker,38,150,25.3,NA
+BEL,Belgien,West,Westeuropa,23,Wilmes II,MR,2020-03-19,2020-10-01,minority,38,150,25.3,https://en.wikipedia.org/wiki/Wilm%C3%A8s_II_Government
+BEL,Belgien,West,Westeuropa,23,De Croo,PVV|VLD,2020-10-01,2025-01-01,majority,88,150,58.7,NA
+BEL,Belgien,West,Westeuropa,23,De Wever I (Arizona coalition),NVA+MR+Vooruit+CD&V+Les Engagés,2025-01-01,2027-01-01,majority,81,150,54,NA
+NLD,Niederlande,West,Westeuropa,24,De Geer II,CHU,1939-08-10,1945-06-24,majority,83,100,83,NA
+NLD,Niederlande,West,Westeuropa,24,Schermerhorn,VDB,1945-06-24,1946-07-03,caretaker,54,100,54,NA
+NLD,Niederlande,West,Westeuropa,24,Beel I,KVP,1946-07-03,1948-08-07,majority,61,100,61,NA
+NLD,Niederlande,West,Westeuropa,24,Drees I,PvdA,1948-08-07,1951-03-15,majority,76,100,76,NA
+NLD,Niederlande,West,Westeuropa,24,Drees II,PvdA,1951-03-15,1952-09-02,majority,76,100,76,NA
+NLD,Niederlande,West,Westeuropa,24,Drees III,PvdA,1952-09-02,1956-10-12,majority,81,100,81,NA
+NLD,Niederlande,West,Westeuropa,24,Drees IV,PvdA,1956-10-12,1958-12-22,majority,127,150,84.7,NA
+NLD,Niederlande,West,Westeuropa,24,Beel II,KVP,1958-12-22,1959-05-19,caretaker,77,150,51.3,NA
+NLD,Niederlande,West,Westeuropa,24,De Quay,KVP,1959-05-19,1963-07-24,majority,94,150,62.7,NA
+NLD,Niederlande,West,Westeuropa,24,Marijnen,KVP,1963-07-24,1965-04-14,majority,92,150,61.3,NA
+NLD,Niederlande,West,Westeuropa,24,Cals,KVP,1965-04-14,1966-11-22,majority,106,150,70.7,NA
+NLD,Niederlande,West,Westeuropa,24,Zijlstra,ARP,1966-11-22,1967-04-05,caretaker,63,150,42,NA
+NLD,Niederlande,West,Westeuropa,24,De Jong,KVP,1967-04-05,1971-06-07,majority,86,150,57.3,NA
+NLD,Niederlande,West,Westeuropa,24,Biesheuvel I,ARP,1971-06-07,1972-08-09,majority,82,150,54.7,NA
+NLD,Niederlande,West,Westeuropa,24,Biesheuvel II,ARP,1972-08-09,1973-05-11,caretaker,74,150,49.3,NA
+NLD,Niederlande,West,Westeuropa,24,Den Uyl I,PvdA,1973-05-11,1977-05-25,majority,97,150,64.7,NA
+NLD,Niederlande,West,Westeuropa,24,Den Uyl II,PvdA,1977-05-25,1977-12-19,caretaker,113,150,75.3,NA
+NLD,Niederlande,West,Westeuropa,24,Van Agt I,CDA,1977-12-19,1981-09-11,majority,77,150,51.3,NA
+NLD,Niederlande,West,Westeuropa,24,Van Agt II,CDA,1981-09-11,1982-05-29,majority,109,150,72.7,NA
+NLD,Niederlande,West,Westeuropa,24,Van Agt III,CDA,1982-05-29,1982-11-04,caretaker,65,150,43.3,NA
+NLD,Niederlande,West,Westeuropa,24,Lubbers I,CDA,1982-11-04,1986-07-14,majority,81,150,54,NA
+NLD,Niederlande,West,Westeuropa,24,Lubbers II,CDA,1986-07-14,1989-11-07,majority,81,150,54,NA
+NLD,Niederlande,West,Westeuropa,24,Lubbers III,CDA,1989-11-07,1994-08-22,majority,103,150,68.7,NA
+NLD,Niederlande,West,Westeuropa,24,Kok I,PvdA,1994-08-22,1998-08-03,majority,92,150,61.3,NA
+NLD,Niederlande,West,Westeuropa,24,Kok II,PvdA,1998-08-03,2002-07-22,majority,97,150,64.7,NA
+NLD,Niederlande,West,Westeuropa,24,Balkenende I,CDA,2002-07-22,2002-10-16,majority,93,150,62,NA
+NLD,Niederlande,West,Westeuropa,24,Balkenende II,CDA,2002-10-16,2003-05-27,caretaker,93,150,62,NA
+NLD,Niederlande,West,Westeuropa,24,Balkenende III,CDA,2003-05-27,2006-07-07,majority,78,150,52,NA
+NLD,Niederlande,West,Westeuropa,24,Balkenende IV,CDA,2006-07-07,2007-02-22,caretaker,71,150,47.3,NA
+NLD,Niederlande,West,Westeuropa,24,Balkenende V,CDA,2007-02-22,2010-02-23,majority,80,150,53.3,NA
+NLD,Niederlande,West,Westeuropa,24,Balkenende VI,CDA,2010-02-23,2010-10-14,caretaker,47,150,31.3,NA
+NLD,Niederlande,West,Westeuropa,24,Rutte I,VVD,2010-10-14,2012-04-23,minority,52,150,34.7,https://en.wikipedia.org/wiki/First_Rutte_cabinet
+NLD,Niederlande,West,Westeuropa,24,Rutte II,VVD,2012-04-23,2012-11-05,caretaker,52,150,34.7,NA
+NLD,Niederlande,West,Westeuropa,24,Rutte III,VVD,2012-11-05,2017-03-15,majority,79,150,52.7,NA
+NLD,Niederlande,West,Westeuropa,24,Rutte IV,VVD,2017-03-15,2017-10-26,caretaker,42,150,28,NA
+NLD,Niederlande,West,Westeuropa,24,Rutte V,VVD,2017-10-26,2021-01-15,majority,76,150,50.7,NA
+NLD,Niederlande,West,Westeuropa,24,Rutte VI,VVD,2021-01-15,2022-01-10,caretaker,76,150,50.7,NA
+NLD,Niederlande,West,Westeuropa,24,Rutte VII,VVD,2022-01-10,2025-01-01,majority,78,150,52,NA
+NLD,Niederlande,West,Westeuropa,24,Schoof / Hague II,D66+VVD+CDA,2025-01-01,2026-01-01,minority,66,150,44,NA
+NLD,Niederlande,West,Westeuropa,24,Hague II (D66-led),D66+VVD+CDA,2026-01-01,2027-01-01,minority,66,150,44,NA
+IRL,Irland,West,Westeuropa,25,Valera VII,FF,1944-06-09,1948-02-18,majority,76,138,55.1,NA
+IRL,Irland,West,Westeuropa,25,Costello I,FG,1948-02-18,1951-06-13,minority,67,147,45.6,https://en.wikipedia.org/wiki/Government_of_the_13th_D%C3%A1il
+IRL,Irland,West,Westeuropa,25,Valera VIII,FF,1951-06-13,1954-06-02,minority,69,147,46.9,https://en.wikipedia.org/wiki/Government_of_the_14th_D%C3%A1il
+IRL,Irland,West,Westeuropa,25,Costello II,FG,1954-06-02,1957-03-20,majority,74,147,50.3,NA
+IRL,Irland,West,Westeuropa,25,Valera IX,FF,1957-03-20,1959-06-23,majority,78,147,53.1,NA
+IRL,Irland,West,Westeuropa,25,Lemass I,FF,1959-06-23,1961-10-11,majority,78,147,53.1,NA
+IRL,Irland,West,Westeuropa,25,Lemass II,FF,1961-10-11,1965-04-21,minority,70,144,48.6,https://en.wikipedia.org/wiki/Government_of_the_17th_D%C3%A1il
+IRL,Irland,West,Westeuropa,25,Lemass III,FF,1965-04-21,1966-11-10,majority,72,144,50,NA
+IRL,Irland,West,Westeuropa,25,Lynch I,FF,1966-11-10,1969-07-02,majority,72,144,50,NA
+IRL,Irland,West,Westeuropa,25,Lynch II,FF,1969-07-02,1973-03-14,majority,75,144,52.1,NA
+IRL,Irland,West,Westeuropa,25,Cosgrave L,FG,1973-03-14,1977-07-05,majority,73,144,50.7,NA
+IRL,Irland,West,Westeuropa,25,Lynch III,FF,1977-07-05,1979-12-12,majority,84,148,56.8,NA
+IRL,Irland,West,Westeuropa,25,Haughey I,FF,1979-12-12,1981-06-30,majority,84,148,56.8,NA
+IRL,Irland,West,Westeuropa,25,Fitzgerald I,FG,1981-06-30,1982-03-09,minority,80,166,48.2,https://en.wikipedia.org/wiki/Government_of_the_22nd_D%C3%A1il
+IRL,Irland,West,Westeuropa,25,Haughey II,FF,1982-03-09,1982-12-14,minority,81,166,48.8,https://en.wikipedia.org/wiki/Government_of_the_23rd_D%C3%A1il
+IRL,Irland,West,Westeuropa,25,Fitzgerald II,FG,1982-12-14,1987-03-10,majority,86,166,51.8,NA
+IRL,Irland,West,Westeuropa,25,Haughey III,FF,1987-03-10,1989-07-12,minority,81,166,48.8,https://en.wikipedia.org/wiki/Government_of_the_25th_D%C3%A1il
+IRL,Irland,West,Westeuropa,25,Haughey IV,FF,1989-07-12,1992-02-11,majority,83,166,50,NA
+IRL,Irland,West,Westeuropa,25,Reynolds I,FF,1992-02-11,1993-01-12,majority,83,166,50,NA
+IRL,Irland,West,Westeuropa,25,Reynolds II,FF,1993-01-12,1994-12-15,majority,101,166,60.8,NA
+IRL,Irland,West,Westeuropa,25,Bruton,FG,1994-12-15,1997-06-26,majority,85,166,51.2,NA
+IRL,Irland,West,Westeuropa,25,Ahern I,FF,1997-06-26,2002-06-06,minority,81,166,48.8,https://en.wikipedia.org/wiki/Government_of_the_28th_D%C3%A1il
+IRL,Irland,West,Westeuropa,25,Ahern II,FF,2002-06-06,2007-06-14,majority,89,166,53.6,NA
+IRL,Irland,West,Westeuropa,25,Ahern III,FF,2007-06-14,2008-05-07,majority,86,166,51.8,NA
+IRL,Irland,West,Westeuropa,25,Cowen,FF,2008-05-07,2011-03-09,majority,86,166,51.8,NA
+IRL,Irland,West,Westeuropa,25,Kenny I,FG,2011-03-09,2016-05-06,majority,113,166,68.1,NA
+IRL,Irland,West,Westeuropa,25,Kenny II,FG,2016-05-06,2017-06-14,minority,56,158,35.4,https://en.wikipedia.org/wiki/Government_of_the_32nd_D%C3%A1il
+IRL,Irland,West,Westeuropa,25,Varadkar I,FG,2017-06-14,2020-02-08,minority,56,158,35.4,https://en.wikipedia.org/wiki/Government_of_the_32nd_D%C3%A1il
+IRL,Irland,West,Westeuropa,25,Varadkar II,FG,2020-02-08,2020-06-27,caretaker,35,160,21.9,NA
+IRL,Irland,West,Westeuropa,25,Martin,FF,2020-06-27,2025-01-01,majority,85,160,53.1,NA
+IRL,Irland,West,Westeuropa,25,Martin I,Fianna Fáil+Fine Gael+Independents,2025-01-01,2027-01-01,majority,87,160,54.6,NA
+GBR,Großbritann.,West,Westeuropa,26,Churchill I,Con,1940-05-10,1945-05-23,caretaker,541,615,88,NA
+GBR,Großbritann.,West,Westeuropa,26,Churchill II,Con,1945-05-23,1945-07-26,caretaker,420,615,68.3,NA
+GBR,Großbritann.,West,Westeuropa,26,Attlee I,Lab,1945-07-26,1950-02-28,majority,393,640,61.4,NA
+GBR,Großbritann.,West,Westeuropa,26,Attlee II,Lab,1950-02-28,1951-10-26,majority,315,625,50.4,NA
+GBR,Großbritann.,West,Westeuropa,26,Churchill III,Con,1951-10-26,1955-04-06,minority,302,625,48.3,https://en.wikipedia.org/wiki/Third_Churchill_ministry
+GBR,Großbritann.,West,Westeuropa,26,Eden I,Con,1955-04-06,1955-05-26,minority,302,625,48.3,NA
+GBR,Großbritann.,West,Westeuropa,26,Eden II,Con,1955-05-26,1957-01-10,majority,324,630,51.4,NA
+GBR,Großbritann.,West,Westeuropa,26,Macmillan I,Con,1957-01-10,1959-10-14,majority,324,630,51.4,NA
+GBR,Großbritann.,West,Westeuropa,26,Macmillan II,Con,1959-10-14,1963-10-18,majority,345,630,54.8,NA
+GBR,Großbritann.,West,Westeuropa,26,Douglas-Home,Con,1963-10-18,1964-10-16,majority,345,630,54.8,NA
+GBR,Großbritann.,West,Westeuropa,26,Wilson I,Lab,1964-10-16,1966-04-05,majority,317,630,50.3,NA
+GBR,Großbritann.,West,Westeuropa,26,Wilson II,Lab,1966-04-05,1970-06-19,majority,364,630,57.8,NA
+GBR,Großbritann.,West,Westeuropa,26,Heath,Con,1970-06-19,1974-03-04,majority,330,630,52.4,NA
+GBR,Großbritann.,West,Westeuropa,26,Wilson III,Lab,1974-03-04,1974-10-10,minority,301,635,47.4,https://en.wikipedia.org/wiki/Third_Wilson_ministry
+GBR,Großbritann.,West,Westeuropa,26,Wilson IV,Lab,1974-10-10,1976-04-05,majority,319,635,50.2,NA
+GBR,Großbritann.,West,Westeuropa,26,Callaghan,Lab,1976-04-05,1979-05-04,majority,319,635,50.2,NA
+GBR,Großbritann.,West,Westeuropa,26,Thatcher I,Con,1979-05-04,1983-06-09,majority,339,635,53.4,NA
+GBR,Großbritann.,West,Westeuropa,26,Thatcher II,Con,1983-06-09,1987-06-11,majority,397,650,61.1,NA
+GBR,Großbritann.,West,Westeuropa,26,Thatcher III,Con,1987-06-11,1990-11-28,majority,376,650,57.8,NA
+GBR,Großbritann.,West,Westeuropa,26,Major I,Con,1990-11-28,1992-04-09,majority,376,650,57.8,NA
+GBR,Großbritann.,West,Westeuropa,26,Major II,Con,1992-04-09,1997-05-02,majority,336,651,51.6,NA
+GBR,Großbritann.,West,Westeuropa,26,Blair I,Lab,1997-05-02,2001-06-07,majority,419,659,63.6,NA
+GBR,Großbritann.,West,Westeuropa,26,Blair II,Lab,2001-06-07,2005-05-06,majority,412,659,62.5,NA
+GBR,Großbritann.,West,Westeuropa,26,Blair III,Lab,2005-05-06,2007-06-27,majority,355,646,55,NA
+GBR,Großbritann.,West,Westeuropa,26,Brown,Lab,2007-06-27,2010-05-11,majority,355,646,55,NA
+GBR,Großbritann.,West,Westeuropa,26,Cameron I,Con,2010-05-11,2015-05-08,majority,364,650,56,NA
+GBR,Großbritann.,West,Westeuropa,26,Cameron II,Con,2015-05-08,2016-07-13,majority,331,650,50.9,NA
+GBR,Großbritann.,West,Westeuropa,26,May I,Con,2016-07-13,2017-06-11,majority,331,650,50.9,NA
+GBR,Großbritann.,West,Westeuropa,26,May II,Con,2017-06-11,2019-07-24,minority,318,650,48.9,https://en.wikipedia.org/wiki/Second_May_ministry
+GBR,Großbritann.,West,Westeuropa,26,Johnson I,Con,2019-07-24,2019-12-13,minority,318,650,48.9,NA
+GBR,Großbritann.,West,Westeuropa,26,Johnson II,Con,2019-12-13,2022-09-06,majority,365,650,56.2,NA
+GBR,Großbritann.,West,Westeuropa,26,Truss,Con,2022-09-06,2022-10-25,majority,365,650,56.2,NA
+GBR,Großbritann.,West,Westeuropa,26,Sunak,Con,2022-10-25,2025-01-01,majority,365,650,56.2,NA
+GBR,Großbritann.,West,Westeuropa,26,Starmer,Labour,2025-01-01,2027-01-01,majority,403,650,62,NA
+DNK,Dänemark,Nord,Nordeuropa,27,Stauning V,Sd,1939-04-03,1945-05-05,majority,78,148,52.7,NA
+DNK,Dänemark,Nord,Nordeuropa,27,Buhl II,Sd,1945-05-05,1945-11-07,caretaker,141,148,95.3,NA
+DNK,Dänemark,Nord,Nordeuropa,27,Kristensen,V,1945-11-07,1947-11-13,minority,38,149,25.5,https://en.wikipedia.org/wiki/Kristensen_Cabinet
+DNK,Dänemark,Nord,Nordeuropa,27,Hedtoft I,Sd,1947-11-13,1950-09-16,minority,57,150,38,https://de.wikipedia.org/wiki/Regierung_Hedtoft_I
+DNK,Dänemark,Nord,Nordeuropa,27,Hedtoft II,Sd,1950-09-16,1950-10-30,minority,59,151,39.1,NA
+DNK,Dänemark,Nord,Nordeuropa,27,Eriksen I,V,1950-10-30,1953-04-21,minority,59,151,39.1,https://de.wikipedia.org/wiki/Regierung_Eriksen
+DNK,Dänemark,Nord,Nordeuropa,27,Eriksen II,V,1953-04-21,1953-09-30,minority,59,151,39.1,https://de.wikipedia.org/wiki/Regierung_Eriksen
+DNK,Dänemark,Nord,Nordeuropa,27,Hedtoft III,Sd,1953-09-30,1955-02-01,minority,74,179,41.3,https://de.wikipedia.org/wiki/Regierung_Hedtoft_II
+DNK,Dänemark,Nord,Nordeuropa,27,Hansen I,Sd,1955-02-01,1957-05-28,minority,74,179,41.3,https://de.wikipedia.org/wiki/Regierung_Hansen_I
+DNK,Dänemark,Nord,Nordeuropa,27,Hansen II,Sd,1957-05-28,1960-02-21,majority,93,179,52,NA
+DNK,Dänemark,Nord,Nordeuropa,27,Kampmann I,Sd,1960-02-21,1960-11-18,majority,93,179,52,NA
+DNK,Dänemark,Nord,Nordeuropa,27,Kampmann II,Sd,1960-11-18,1962-09-03,minority,87,179,48.6,https://de.wikipedia.org/wiki/Regierung_Kampmann
+DNK,Dänemark,Nord,Nordeuropa,27,Krag I,Sd,1962-09-03,1964-09-26,minority,87,179,48.6,https://de.wikipedia.org/wiki/Regierung_Krag_I
+DNK,Dänemark,Nord,Nordeuropa,27,Krag II,Sd,1964-09-26,1966-11-22,minority,76,179,42.5,https://de.wikipedia.org/wiki/Regierung_Krag_II
+DNK,Dänemark,Nord,Nordeuropa,27,Krag III,Sd,1966-11-22,1968-02-02,minority,69,179,38.5,https://de.wikipedia.org/wiki/Regierung_Krag_II
+DNK,Dänemark,Nord,Nordeuropa,27,Baunsgaard,RV,1968-02-02,1971-10-11,majority,98,179,54.7,NA
+DNK,Dänemark,Nord,Nordeuropa,27,Krag IV,Sd,1971-10-11,1972-10-05,minority,70,179,39.1,https://de.wikipedia.org/wiki/Regierung_Krag_III
+DNK,Dänemark,Nord,Nordeuropa,27,Jorgensen I,Sd,1972-10-05,1973-12-19,minority,70,179,39.1,https://de.wikipedia.org/wiki/Regierung_J%C3%B8rgensen_I
+DNK,Dänemark,Nord,Nordeuropa,27,Hartling,V,1973-12-19,1975-02-13,minority,22,179,12.3,https://de.wikipedia.org/wiki/Regierung_Hartling
+DNK,Dänemark,Nord,Nordeuropa,27,Jorgensen II,Sd,1975-02-13,1977-02-15,minority,53,179,29.6,https://en.wikipedia.org/wiki/J%C3%B8rgensen_Cabinet
+DNK,Dänemark,Nord,Nordeuropa,27,Jorgensen III,Sd,1977-02-15,1978-08-30,minority,65,179,36.3,https://en.wikipedia.org/wiki/J%C3%B8rgensen_Cabinet
+DNK,Dänemark,Nord,Nordeuropa,27,Jorgensen IV,Sd,1978-08-30,1979-10-26,minority,86,179,48,https://de.wikipedia.org/wiki/Regierung_J%C3%B8rgensen_III
+DNK,Dänemark,Nord,Nordeuropa,27,Jorgensen V,Sd,1979-10-26,1981-12-30,minority,68,179,38,https://en.wikipedia.org/wiki/J%C3%B8rgensen_Cabinet
+DNK,Dänemark,Nord,Nordeuropa,27,Jorgensen VI,Sd,1981-12-30,1982-09-10,minority,59,179,33,https://de.wikipedia.org/wiki/Regierung_J%C3%B8rgensen_V
+DNK,Dänemark,Nord,Nordeuropa,27,Schluter I,KF,1982-09-10,1984-01-10,minority,65,179,36.3,https://de.wikipedia.org/wiki/Regierung_Schl%C3%BCter_I
+DNK,Dänemark,Nord,Nordeuropa,27,Schluter II,KF,1984-01-10,1987-09-10,minority,77,179,43,https://de.wikipedia.org/wiki/Regierung_Schl%C3%BCter_I
+DNK,Dänemark,Nord,Nordeuropa,27,Schluter III,KF,1987-09-10,1988-06-03,minority,70,179,39.1,NA
+DNK,Dänemark,Nord,Nordeuropa,27,Schluter IV,KF,1988-06-03,1990-12-18,minority,67,179,37.4,https://de.wikipedia.org/wiki/Regierung_Schl%C3%BCter_III
+DNK,Dänemark,Nord,Nordeuropa,27,Schluter V,KF,1990-12-18,1993-01-25,minority,59,179,33,https://de.wikipedia.org/wiki/Regierung_Schl%C3%BCter_IV
+DNK,Dänemark,Nord,Nordeuropa,27,Rasmussen N I,Sd,1993-01-25,1994-09-27,minority,89,179,49.7,https://de.wikipedia.org/wiki/Regierung_Poul_Nyrup_Rasmussen_I
+DNK,Dänemark,Nord,Nordeuropa,27,Rasmussen N II,Sd,1994-09-27,1996-12-30,minority,75,179,41.9,https://de.wikipedia.org/wiki/Regierung_Poul_Nyrup_Rasmussen_II
+DNK,Dänemark,Nord,Nordeuropa,27,Rasmussen N III,Sd,1996-12-30,1998-03-11,minority,70,179,39.1,https://de.wikipedia.org/wiki/Regierung_Poul_Nyrup_Rasmussen_III
+DNK,Dänemark,Nord,Nordeuropa,27,Rasmussen N IV,Sd,1998-03-11,2001-11-27,minority,70,179,39.1,https://de.wikipedia.org/wiki/Regierung_Poul_Nyrup_Rasmussen_IV
+DNK,Dänemark,Nord,Nordeuropa,27,Rasmussen F I,V,2001-11-27,2005-02-18,minority,72,179,40.2,https://de.wikipedia.org/wiki/Regierung_Anders_Fogh_Rasmussen_I
+DNK,Dänemark,Nord,Nordeuropa,27,Rasmussen F II,V,2005-02-18,2007-11-23,minority,70,179,39.1,https://de.wikipedia.org/wiki/Regierung_Anders_Fogh_Rasmussen_II
+DNK,Dänemark,Nord,Nordeuropa,27,Rasmussen F III,V,2007-11-23,2009-04-05,minority,64,179,35.8,https://de.wikipedia.org/wiki/Regierung_Anders_Fogh_Rasmussen_III
+DNK,Dänemark,Nord,Nordeuropa,27,Rasmussen L I,V,2009-04-05,2011-10-02,minority,65,179,36.3,https://de.wikipedia.org/wiki/Regierung_Lars_L%C3%B8kke_Rasmussen_I
+DNK,Dänemark,Nord,Nordeuropa,27,Thorning-Schmidt I,Sd,2011-10-02,2014-02-03,minority,77,179,43,https://de.wikipedia.org/wiki/Regierung_Thorning-Schmidt_I
+DNK,Dänemark,Nord,Nordeuropa,27,Thorning-Schmidt II,Sd,2014-02-03,2015-06-28,minority,61,179,34.1,https://de.wikipedia.org/wiki/Regierung_Thorning-Schmidt_II
+DNK,Dänemark,Nord,Nordeuropa,27,Rasmussen L II,V,2015-06-28,2016-11-28,minority,34,179,19,https://de.wikipedia.org/wiki/Regierung_Lars_L%C3%B8kke_Rasmussen_II
+DNK,Dänemark,Nord,Nordeuropa,27,Rasmussen L III,V,2016-11-28,2019-06-27,minority,53,179,29.6,https://de.wikipedia.org/wiki/Regierung_Lars_L%C3%B8kke_Rasmussen_III
+DNK,Dänemark,Nord,Nordeuropa,27,Frederiksen I,Sd,2019-06-27,2022-12-15,minority,48,179,26.8,https://de.wikipedia.org/wiki/Regierung_Frederiksen_I
+DNK,Dänemark,Nord,Nordeuropa,27,Frederiksen II,Sd,2022-12-15,2025-01-01,minority,89,179,49.7,https://de.wikipedia.org/wiki/Regierung_Frederiksen_II
+DNK,Dänemark,Nord,Nordeuropa,27,Frederiksen II,Socialdemokratiet+Venstre+Moderaterne,2025-01-01,2026-01-01,minority,89,179,49.7,https://de.wikipedia.org/wiki/Regierung_Frederiksen_II
+DNK,Dänemark,Nord,Nordeuropa,27,Frederiksen III,Socialdemokratiet+other left-wing parties,2026-01-01,2027-01-01,minority,84,179,46.9,NA
+FIN,Finnland,Nord,Nordeuropa,28,Cajander III,KE|SLK,1937-03-12,1944-09-21,majority,143,200,71.5,NA
+FIN,Finnland,Nord,Nordeuropa,28,Castren,KOK,1944-09-21,1944-11-17,majority,190,200,95,NA
+FIN,Finnland,Nord,Nordeuropa,28,Paasikivi I,none,1944-11-17,1945-04-17,majority,172,200,86,NA
+FIN,Finnland,Nord,Nordeuropa,28,Paasikivi II,none,1945-04-17,1946-03-26,majority,171,200,85.5,NA
+FIN,Finnland,Nord,Nordeuropa,28,Pekkala,DL|VAS,1946-03-26,1948-07-29,majority,162,200,81,NA
+FIN,Finnland,Nord,Nordeuropa,28,Fagerholm I,SSDP,1948-07-29,1950-03-17,minority,54,200,27,https://en.wikipedia.org/wiki/Fagerholm_I_Cabinet
+FIN,Finnland,Nord,Nordeuropa,28,Kekkonen I,KESK,1950-03-17,1951-01-17,minority,74,200,37,https://en.wikipedia.org/wiki/Kekkonen_I_cabinet
+FIN,Finnland,Nord,Nordeuropa,28,Kekkonen II,KESK,1951-01-17,1951-09-20,majority,128,200,64,NA
+FIN,Finnland,Nord,Nordeuropa,28,Kekkonen III,KESK,1951-09-20,1953-07-09,majority,118,200,59,NA
+FIN,Finnland,Nord,Nordeuropa,28,Kekkonen IV,KESK,1953-07-09,1953-11-17,minority,65,200,32.5,NA
+FIN,Finnland,Nord,Nordeuropa,28,Tuomioja,KE|SLK,1953-11-17,1954-05-05,caretaker,103,200,51.5,NA
+FIN,Finnland,Nord,Nordeuropa,28,Torngren,RKP-SFP,1954-05-05,1954-10-20,majority,119,200,59.5,NA
+FIN,Finnland,Nord,Nordeuropa,28,Kekkonen V,KESK,1954-10-20,1956-03-03,majority,107,200,53.5,NA
+FIN,Finnland,Nord,Nordeuropa,28,Fagerholm II,SSDP,1956-03-03,1957-05-27,majority,132,200,66,NA
+FIN,Finnland,Nord,Nordeuropa,28,Sukselainen I,KESK,1957-05-27,1957-09-02,minority,78,200,39,https://en.wikipedia.org/wiki/Sukselainen_I_cabinet
+FIN,Finnland,Nord,Nordeuropa,28,Sukselainen II,KESK,1957-09-02,1957-11-29,minority,66,200,33,NA
+FIN,Finnland,Nord,Nordeuropa,28,Fieandt,none,1957-11-29,1958-04-25,caretaker,0,200,0,NA
+FIN,Finnland,Nord,Nordeuropa,28,Kuuskoski,none,1958-04-25,1958-08-29,caretaker,0,200,0,NA
+FIN,Finnland,Nord,Nordeuropa,28,Fagerholm III,SSDP,1958-08-29,1959-01-13,majority,136,200,68,NA
+FIN,Finnland,Nord,Nordeuropa,28,Sukselainen III,KESK,1959-01-13,1961-07-14,minority,61,200,30.5,https://en.wikipedia.org/wiki/Sukselainen_II_Cabinet
+FIN,Finnland,Nord,Nordeuropa,28,Miettunen I,KESK,1961-07-14,1962-04-13,minority,48,200,24,NA
+FIN,Finnland,Nord,Nordeuropa,28,Karjalainen I,KESK,1962-04-13,1963-12-18,majority,113,200,56.5,NA
+FIN,Finnland,Nord,Nordeuropa,28,Lehto,none,1963-12-18,1964-09-12,caretaker,0,200,0,NA
+FIN,Finnland,Nord,Nordeuropa,28,Virolainen,KESK,1964-09-12,1966-05-27,majority,111,200,55.5,NA
+FIN,Finnland,Nord,Nordeuropa,28,Paasio I,SSDP,1966-05-27,1968-03-22,majority,152,200,76,NA
+FIN,Finnland,Nord,Nordeuropa,28,Koivisto I,SSDP,1968-03-22,1970-05-14,majority,163,200,81.5,NA
+FIN,Finnland,Nord,Nordeuropa,28,Aura I,none,1970-05-14,1970-07-15,caretaker,0,200,0,NA
+FIN,Finnland,Nord,Nordeuropa,28,Karjalainen II,KESK,1970-07-15,1971-03-26,majority,143,200,71.5,NA
+FIN,Finnland,Nord,Nordeuropa,28,Karjalainen III,KESK,1971-03-26,1971-10-29,majority,132,200,66,NA
+FIN,Finnland,Nord,Nordeuropa,28,Aura II,none,1971-10-29,1972-02-23,caretaker,0,200,0,NA
+FIN,Finnland,Nord,Nordeuropa,28,Paasio II,SSDP,1972-02-23,1972-09-04,minority,55,200,27.5,https://en.wikipedia.org/wiki/Paasio_II_cabinet
+FIN,Finnland,Nord,Nordeuropa,28,Sorsa I,SSDP,1972-09-04,1975-06-13,majority,106,200,53,NA
+FIN,Finnland,Nord,Nordeuropa,28,Liinamaa,none,1975-06-13,1975-11-30,caretaker,0,200,0,NA
+FIN,Finnland,Nord,Nordeuropa,28,Miettunen II,KESK,1975-11-30,1976-09-29,majority,151,200,75.5,NA
+FIN,Finnland,Nord,Nordeuropa,28,Miettunen III,KESK,1976-09-29,1977-05-15,minority,57,200,28.5,NA
+FIN,Finnland,Nord,Nordeuropa,28,Sorsa II,SSDP,1977-05-15,1978-03-02,majority,151,200,75.5,NA
+FIN,Finnland,Nord,Nordeuropa,28,Sorsa III,SSDP,1978-03-02,1979-05-26,majority,142,200,71,NA
+FIN,Finnland,Nord,Nordeuropa,28,Koivisto II,SSDP,1979-05-26,1982-02-19,majority,132,200,66,NA
+FIN,Finnland,Nord,Nordeuropa,28,Sorsa IV,SSDP,1982-02-19,1982-12-31,majority,132,200,66,NA
+FIN,Finnland,Nord,Nordeuropa,28,Sorsa V,SSDP,1982-12-31,1983-05-06,majority,101,200,50.5,NA
+FIN,Finnland,Nord,Nordeuropa,28,Sorsa VI,SSDP,1983-05-06,1987-04-30,majority,122,200,61,NA
+FIN,Finnland,Nord,Nordeuropa,28,Holkeri I,KOK,1987-04-30,1990-08-28,majority,130,200,65,NA
+FIN,Finnland,Nord,Nordeuropa,28,Holkeri II,SSDP,1990-08-28,1991-04-26,majority,121,200,60.5,NA
+FIN,Finnland,Nord,Nordeuropa,28,Aho I,KESK,1991-04-26,1994-06-26,majority,114,200,57,NA
+FIN,Finnland,Nord,Nordeuropa,28,Aho II,KESK,1994-06-26,1995-04-13,majority,106,200,53,NA
+FIN,Finnland,Nord,Nordeuropa,28,Lipponen I,SSDP,1995-04-13,1999-04-15,majority,144,200,72,NA
+FIN,Finnland,Nord,Nordeuropa,28,Lipponen II,SSDP,1999-04-15,2002-05-31,majority,139,200,69.5,NA
+FIN,Finnland,Nord,Nordeuropa,28,Lipponen III,SSDP,2002-05-31,2003-04-17,majority,128,200,64,NA
+FIN,Finnland,Nord,Nordeuropa,28,Jaatteenmaki,KESK,2003-04-17,2003-06-24,majority,116,200,58,NA
+FIN,Finnland,Nord,Nordeuropa,28,Vanhanen I,KESK,2003-06-24,2007-04-19,majority,116,200,58,NA
+FIN,Finnland,Nord,Nordeuropa,28,Vanhanen II,KESK,2007-04-19,2010-06-22,majority,125,200,62.5,NA
+FIN,Finnland,Nord,Nordeuropa,28,Kiviniemi,KESK,2010-06-22,2011-06-22,majority,125,200,62.5,NA
+FIN,Finnland,Nord,Nordeuropa,28,Katainen I,KOK,2011-06-22,2014-03-25,majority,125,200,62.5,NA
+FIN,Finnland,Nord,Nordeuropa,28,Katainen II,KOK,2014-03-25,2014-06-24,majority,111,200,55.5,NA
+FIN,Finnland,Nord,Nordeuropa,28,Stubb I,KOK,2014-06-24,2014-09-20,majority,111,200,55.5,NA
+FIN,Finnland,Nord,Nordeuropa,28,Stubb II,KOK,2014-09-20,2015-05-29,majority,101,200,50.5,NA
+FIN,Finnland,Nord,Nordeuropa,28,Sipilae I,KESK,2015-05-29,2017-06-13,majority,124,200,62,NA
+FIN,Finnland,Nord,Nordeuropa,28,Sipilae II,KESK,2017-06-13,2019-06-06,majority,106,200,53,NA
+FIN,Finnland,Nord,Nordeuropa,28,Rinne,SSDP,2019-06-06,2019-12-10,majority,116,200,58,NA
+FIN,Finnland,Nord,Nordeuropa,28,Marin,SSDP,2019-12-10,2023-06-20,majority,116,200,58,NA
+FIN,Finnland,Nord,Nordeuropa,28,Orpo,KOK,2023-06-20,2025-01-01,majority,108,200,54,NA
+FIN,Finnland,Nord,Nordeuropa,28,Orpo,Kokoomus+PS+RKP+KD,2025-01-01,2027-01-01,majority,108,200,54,NA
+SWE,Schweden,Nord,Nordeuropa,29,Hansson IV,SAP,1940-09-15,1944-09-17,caretaker,227,230,98.7,NA
+SWE,Schweden,Nord,Nordeuropa,29,Hansson V,SAP,1944-09-17,1945-07-31,caretaker,215,230,93.5,NA
+SWE,Schweden,Nord,Nordeuropa,29,Hansson VI,SAP,1945-07-31,1946-10-11,majority,115,230,50,NA
+SWE,Schweden,Nord,Nordeuropa,29,Erlander I,SAP,1946-10-11,1948-11-19,majority,115,230,50,NA
+SWE,Schweden,Nord,Nordeuropa,29,Erlander II,SAP,1948-11-19,1951-10-01,minority,112,230,48.7,https://de.wikipedia.org/wiki/Regierung_Erlander_I
+SWE,Schweden,Nord,Nordeuropa,29,Erlander III,SAP,1951-10-01,1952-09-21,majority,142,230,61.7,NA
+SWE,Schweden,Nord,Nordeuropa,29,Erlander IV,SAP,1952-09-21,1956-09-26,majority,136,230,59.1,NA
+SWE,Schweden,Nord,Nordeuropa,29,Erlander V,SAP,1956-09-26,1957-10-31,majority,125,231,54.1,NA
+SWE,Schweden,Nord,Nordeuropa,29,Erlander VI,SAP,1957-10-31,1958-06-01,minority,106,231,45.9,NA
+SWE,Schweden,Nord,Nordeuropa,29,Erlander VII,SAP,1958-06-01,1960-09-18,minority,111,231,48.1,https://de.wikipedia.org/wiki/Regierung_Erlander_III
+SWE,Schweden,Nord,Nordeuropa,29,Erlander VIII,SAP,1960-09-18,1964-09-20,minority,114,232,49.1,https://de.wikipedia.org/wiki/Regierung_Erlander_III
+SWE,Schweden,Nord,Nordeuropa,29,Erlander IX,SAP,1964-09-20,1968-09-15,minority,113,233,48.5,https://de.wikipedia.org/wiki/Regierung_Erlander_III
+SWE,Schweden,Nord,Nordeuropa,29,Erlander X,SAP,1968-09-15,1969-10-14,majority,125,233,53.6,NA
+SWE,Schweden,Nord,Nordeuropa,29,Palme I,SAP,1969-10-14,1970-09-20,majority,125,233,53.6,NA
+SWE,Schweden,Nord,Nordeuropa,29,Palme II,SAP,1970-09-20,1973-09-16,minority,163,350,46.6,https://de.wikipedia.org/wiki/Regierung_Palme_I
+SWE,Schweden,Nord,Nordeuropa,29,Palme III,SAP,1973-09-16,1976-10-07,minority,156,350,44.6,https://de.wikipedia.org/wiki/Regierung_Palme_I
+SWE,Schweden,Nord,Nordeuropa,29,Falldin I,C,1976-10-07,1978-10-13,majority,180,349,51.6,NA
+SWE,Schweden,Nord,Nordeuropa,29,Ullsten,FP,1978-10-13,1979-10-11,minority,39,349,11.2,https://de.wikipedia.org/wiki/Regierung_Ullsten
+SWE,Schweden,Nord,Nordeuropa,29,Falldin II,C,1979-10-11,1981-05-19,majority,175,349,50.1,NA
+SWE,Schweden,Nord,Nordeuropa,29,Falldin III,C,1981-05-19,1982-10-07,minority,102,349,29.2,https://de.wikipedia.org/wiki/Regierung_F%C3%A4lldin_III
+SWE,Schweden,Nord,Nordeuropa,29,Palme IV,SAP,1982-10-07,1985-09-15,minority,166,349,47.6,https://de.wikipedia.org/wiki/Regierung_Palme_II
+SWE,Schweden,Nord,Nordeuropa,29,Palme V,SAP,1985-09-15,1986-03-12,minority,159,349,45.6,NA
+SWE,Schweden,Nord,Nordeuropa,29,Carlsson I,SAP,1986-03-12,1988-09-18,minority,159,349,45.6,https://de.wikipedia.org/wiki/Regierung_Carlsson_I
+SWE,Schweden,Nord,Nordeuropa,29,Carlsson II,SAP,1988-09-18,1990-02-26,minority,156,349,44.7,https://de.wikipedia.org/wiki/Regierung_Carlsson_I
+SWE,Schweden,Nord,Nordeuropa,29,Carlsson III,SAP,1990-02-26,1991-10-03,minority,156,349,44.7,https://de.wikipedia.org/wiki/Regierung_Carlsson_II
+SWE,Schweden,Nord,Nordeuropa,29,Bildt,M,1991-10-03,1994-10-06,minority,170,349,48.7,https://de.wikipedia.org/wiki/Regierung_Carl_Bildt
+SWE,Schweden,Nord,Nordeuropa,29,Carlsson IV,SAP,1994-10-06,1996-03-21,minority,161,349,46.1,https://en.wikipedia.org/wiki/Carlsson_III_cabinet
+SWE,Schweden,Nord,Nordeuropa,29,Persson I,SAP,1996-03-21,1998-10-07,minority,161,349,46.1,https://en.wikipedia.org/wiki/Persson_cabinet
+SWE,Schweden,Nord,Nordeuropa,29,Persson II,SAP,1998-10-07,2002-10-21,minority,131,349,37.5,https://en.wikipedia.org/wiki/Persson_cabinet
+SWE,Schweden,Nord,Nordeuropa,29,Persson III,SAP,2002-10-21,2006-10-05,minority,144,349,41.3,https://en.wikipedia.org/wiki/Persson_cabinet
+SWE,Schweden,Nord,Nordeuropa,29,Reinfeldt I,M,2006-10-05,2010-09-19,majority,178,349,51,NA
+SWE,Schweden,Nord,Nordeuropa,29,Reinfeldt II,M,2010-09-19,2014-10-02,minority,173,349,49.6,https://de.wikipedia.org/wiki/Regierung_Reinfeldt
+SWE,Schweden,Nord,Nordeuropa,29,Lofven I,SAP,2014-10-02,2018-09-09,minority,138,349,39.5,https://de.wikipedia.org/wiki/Regierung_L%C3%B6fven_I
+SWE,Schweden,Nord,Nordeuropa,29,Lofven II,SAP,2018-09-09,2019-01-18,caretaker,116,349,33.2,NA
+SWE,Schweden,Nord,Nordeuropa,29,Lofven III,SAP,2019-01-18,2021-07-09,minority,116,349,33.2,https://de.wikipedia.org/wiki/Regierung_L%C3%B6fven_III
+SWE,Schweden,Nord,Nordeuropa,29,Lofven IV,SAP,2021-07-09,2021-11-30,minority,116,349,33.2,NA
+SWE,Schweden,Nord,Nordeuropa,29,Andersson,SAP,2021-11-30,2022-10-17,minority,100,349,28.7,https://de.wikipedia.org/wiki/Regierung_Andersson
+SWE,Schweden,Nord,Nordeuropa,29,Kristersson,M,2022-10-17,2025-01-01,minority,103,349,29.5,https://de.wikipedia.org/wiki/Regierung_Kristersson
+SWE,Schweden,Nord,Nordeuropa,29,Kristersson,Moderaterna+KD+Liberalerna,2025-01-01,2026-01-01,minority,103,349,29.5,https://de.wikipedia.org/wiki/Regierung_Kristersson
+SWE,Schweden,Nord,Nordeuropa,29,Kristersson (caretaker),Moderaterna+KD+Liberalerna,2026-01-01,2027-01-01,minority,103,349,29.5,NA
+NOR,Norwegen,Nord,Nordeuropa,30,Nygaardsvold II,DNA,1936-10-19,1945-06-25,minority,70,150,46.7,NA
+NOR,Norwegen,Nord,Nordeuropa,30,Gerhardsen I,DNA,1945-06-25,1945-11-05,caretaker,147,150,98,NA
+NOR,Norwegen,Nord,Nordeuropa,30,Gerhardsen II,DNA,1945-11-05,1949-10-10,majority,76,150,50.7,NA
+NOR,Norwegen,Nord,Nordeuropa,30,Gerhardsen III,DNA,1949-10-10,1951-11-19,majority,85,150,56.7,NA
+NOR,Norwegen,Nord,Nordeuropa,30,Torp I,DNA,1951-11-19,1953-10-12,majority,85,150,56.7,NA
+NOR,Norwegen,Nord,Nordeuropa,30,Torp II,DNA,1953-10-12,1955-01-22,majority,77,150,51.3,NA
+NOR,Norwegen,Nord,Nordeuropa,30,Gerhardsen IV,DNA,1955-01-22,1957-10-07,majority,77,150,51.3,NA
+NOR,Norwegen,Nord,Nordeuropa,30,Gerhardsen V,DNA,1957-10-07,1961-09-11,majority,78,150,52,NA
+NOR,Norwegen,Nord,Nordeuropa,30,Gerhardsen VI,DNA,1961-09-11,1963-08-28,minority,74,150,49.3,https://de.wikipedia.org/wiki/Regierung_Gerhardsen_IV
+NOR,Norwegen,Nord,Nordeuropa,30,Lyng,H,1963-08-28,1963-09-25,minority,74,150,49.3,NA
+NOR,Norwegen,Nord,Nordeuropa,30,Gerhardsen VII,DNA,1963-09-25,1965-10-12,minority,74,150,49.3,https://de.wikipedia.org/wiki/Regierung_Gerhardsen_IV
+NOR,Norwegen,Nord,Nordeuropa,30,Borten I,Sp,1965-10-12,1969-09-07,majority,80,150,53.3,NA
+NOR,Norwegen,Nord,Nordeuropa,30,Borten II,Sp,1969-09-07,1971-03-17,majority,76,150,50.7,NA
+NOR,Norwegen,Nord,Nordeuropa,30,Bratteli I,DNA,1971-03-17,1972-10-17,minority,74,150,49.3,https://en.wikipedia.org/wiki/Bratteli%27s_First_Cabinet
+NOR,Norwegen,Nord,Nordeuropa,30,Korvald,KrF,1972-10-17,1973-10-16,caretaker,47,150,31.3,NA
+NOR,Norwegen,Nord,Nordeuropa,30,Bratteli II,DNA,1973-10-16,1976-01-12,minority,62,155,40,https://de.wikipedia.org/wiki/Regierung_Bratteli_II
+NOR,Norwegen,Nord,Nordeuropa,30,Nordli I,DNA,1976-01-12,1977-09-11,minority,62,155,40,https://de.wikipedia.org/wiki/Regierung_Nordli
+NOR,Norwegen,Nord,Nordeuropa,30,Nordli II,DNA,1977-09-11,1981-02-04,minority,76,155,49,https://de.wikipedia.org/wiki/Regierung_Nordli
+NOR,Norwegen,Nord,Nordeuropa,30,Brundtland I,DNA,1981-02-04,1981-10-14,minority,76,155,49,https://de.wikipedia.org/wiki/Regierung_Brundtland_I
+NOR,Norwegen,Nord,Nordeuropa,30,Willoch I,H,1981-10-14,1983-06-08,minority,54,155,34.8,https://de.wikipedia.org/wiki/Regierung_Willoch
+NOR,Norwegen,Nord,Nordeuropa,30,Willoch II,H,1983-06-08,1985-09-08,majority,80,155,51.6,NA
+NOR,Norwegen,Nord,Nordeuropa,30,Willoch III,H,1985-09-08,1986-05-09,minority,78,157,49.7,NA
+NOR,Norwegen,Nord,Nordeuropa,30,Brundtland II,DNA,1986-05-09,1989-10-16,minority,71,157,45.2,https://de.wikipedia.org/wiki/Regierung_Brundtland_II
+NOR,Norwegen,Nord,Nordeuropa,30,Syse,H,1989-10-16,1990-11-03,minority,62,165,37.6,https://de.wikipedia.org/wiki/Regierung_Syse
+NOR,Norwegen,Nord,Nordeuropa,30,Brundtland III,DNA,1990-11-03,1993-09-13,minority,63,165,38.2,https://de.wikipedia.org/wiki/Regierung_Brundtland_III
+NOR,Norwegen,Nord,Nordeuropa,30,Brundtland IV,DNA,1993-09-13,1996-10-25,minority,67,165,40.6,https://de.wikipedia.org/wiki/Regierung_Brundtland_III
+NOR,Norwegen,Nord,Nordeuropa,30,Jagland,DNA,1996-10-25,1997-10-17,minority,67,165,40.6,https://de.wikipedia.org/wiki/Regierung_Jagland
+NOR,Norwegen,Nord,Nordeuropa,30,Bondevik I,KrF,1997-10-17,2000-03-17,minority,42,165,25.5,https://de.wikipedia.org/wiki/Regierung_Bondevik_I
+NOR,Norwegen,Nord,Nordeuropa,30,Stoltenberg I,DNA,2000-03-17,2001-10-19,minority,65,165,39.4,https://de.wikipedia.org/wiki/Regierung_Stoltenberg_I
+NOR,Norwegen,Nord,Nordeuropa,30,Bondevik II,KrF,2001-10-19,2005-10-17,minority,62,165,37.6,https://de.wikipedia.org/wiki/Regierung_Bondevik_II
+NOR,Norwegen,Nord,Nordeuropa,30,Stoltenberg II,DNA,2005-10-17,2009-10-20,majority,87,169,51.5,NA
+NOR,Norwegen,Nord,Nordeuropa,30,Stoltenberg III,DNA,2009-10-20,2013-10-16,majority,86,169,50.9,NA
+NOR,Norwegen,Nord,Nordeuropa,30,Solberg I,H,2013-10-16,2017-09-11,minority,77,169,45.6,https://de.wikipedia.org/wiki/Regierung_Solberg
+NOR,Norwegen,Nord,Nordeuropa,30,Solberg II,H,2017-09-11,2018-01-17,minority,72,169,42.6,NA
+NOR,Norwegen,Nord,Nordeuropa,30,Solberg III,H,2018-01-17,2019-01-22,minority,80,169,47.3,https://de.wikipedia.org/wiki/Regierung_Solberg
+NOR,Norwegen,Nord,Nordeuropa,30,Solberg IV,H,2019-01-22,2020-01-24,majority,88,169,52.1,NA
+NOR,Norwegen,Nord,Nordeuropa,30,Solberg V,H,2020-01-24,2021-10-14,minority,61,169,36.1,https://de.wikipedia.org/wiki/Regierung_Solberg
+NOR,Norwegen,Nord,Nordeuropa,30,Store,DNA,2021-10-14,2025-01-01,minority,76,169,45,https://de.wikipedia.org/wiki/Regierung_St%C3%B8re
+NOR,Norwegen,Nord,Nordeuropa,30,Støre II,Arbeiderpartiet,2025-01-01,2027-01-01,minority,53,169,31.4,NA
+ISL,Island,Nord,Nordeuropa,31,Thordarson,none,1942-12-16,1944-10-21,minority,0,52,0,NA
+ISL,Island,Nord,Nordeuropa,31,Thors II,Sj,1944-10-21,1946-06-30,majority,37,52,71.2,NA
+ISL,Island,Nord,Nordeuropa,31,Thors III,Sj,1946-06-30,1947-02-04,majority,39,52,75,NA
+ISL,Island,Nord,Nordeuropa,31,Stefansson,A,1947-02-04,1949-12-06,majority,42,52,80.8,NA
+ISL,Island,Nord,Nordeuropa,31,Thors IV,Sj,1949-12-06,1950-03-14,minority,19,52,36.5,NA
+ISL,Island,Nord,Nordeuropa,31,Steinthorsson,F,1950-03-14,1953-09-11,majority,36,52,69.2,NA
+ISL,Island,Nord,Nordeuropa,31,Thors V,Sj,1953-09-11,1956-07-24,majority,37,52,71.2,NA
+ISL,Island,Nord,Nordeuropa,31,Jonasson V,F,1956-07-24,1958-12-23,majority,33,52,63.5,NA
+ISL,Island,Nord,Nordeuropa,31,Jonsson I,A,1958-12-23,1959-06-28,minority,8,52,15.4,NA
+ISL,Island,Nord,Nordeuropa,31,Jonsson II,A,1959-06-28,1959-11-20,caretaker,6,52,11.5,NA
+ISL,Island,Nord,Nordeuropa,31,Thors VI,Sj,1959-11-20,1963-06-09,majority,33,60,55,NA
+ISL,Island,Nord,Nordeuropa,31,Thors VII,Sj,1963-06-09,1963-11-14,majority,32,60,53.3,NA
+ISL,Island,Nord,Nordeuropa,31,Benediktsson A I,Sj,1963-11-14,1967-06-11,majority,32,60,53.3,NA
+ISL,Island,Nord,Nordeuropa,31,Benediktsson A II,Sj,1967-06-11,1970-07-10,majority,32,60,53.3,NA
+ISL,Island,Nord,Nordeuropa,31,Hafstein,Sj,1970-07-10,1971-07-14,majority,32,60,53.3,NA
+ISL,Island,Nord,Nordeuropa,31,Johannesson I,F,1971-07-14,1974-08-28,majority,32,60,53.3,NA
+ISL,Island,Nord,Nordeuropa,31,Hallgrimsson,Sj,1974-08-28,1978-09-01,majority,42,60,70,NA
+ISL,Island,Nord,Nordeuropa,31,Johannesson II,F,1978-09-01,1979-10-15,majority,40,60,66.7,NA
+ISL,Island,Nord,Nordeuropa,31,Groendal,A,1979-10-15,1980-02-08,caretaker,14,60,23.3,NA
+ISL,Island,Nord,Nordeuropa,31,Thoroddsen,Sj,1980-02-08,1983-05-26,majority,49,60,81.7,NA
+ISL,Island,Nord,Nordeuropa,31,Hermannsson I,F,1983-05-26,1987-07-08,majority,37,60,61.7,NA
+ISL,Island,Nord,Nordeuropa,31,Palsson,Sj,1987-07-08,1988-09-28,majority,41,63,65.1,NA
+ISL,Island,Nord,Nordeuropa,31,Hermannsson II,F,1988-09-28,1989-09-10,minority,31,63,49.2,https://en.wikipedia.org/wiki/Second_cabinet_of_Steingr%C3%ADmur_Hermannsson
+ISL,Island,Nord,Nordeuropa,31,Hermannsson III,F,1989-09-10,1991-04-30,majority,38,63,60.3,NA
+ISL,Island,Nord,Nordeuropa,31,Oddsson I,Sj,1991-04-30,1995-04-13,majority,36,63,57.1,NA
+ISL,Island,Nord,Nordeuropa,31,Oddsson II,Sj,1995-04-13,1999-05-28,majority,40,63,63.5,NA
+ISL,Island,Nord,Nordeuropa,31,Oddsson III,Sj,1999-05-28,2003-05-23,majority,38,63,60.3,NA
+ISL,Island,Nord,Nordeuropa,31,Oddsson IV,Sj,2003-05-23,2004-09-15,majority,34,63,54,NA
+ISL,Island,Nord,Nordeuropa,31,Asgrimsson,F,2004-09-15,2006-06-15,majority,34,63,54,NA
+ISL,Island,Nord,Nordeuropa,31,Haarde I,Sj,2006-06-15,2007-05-24,majority,34,63,54,NA
+ISL,Island,Nord,Nordeuropa,31,Haarde II,Sj,2007-05-24,2009-02-01,majority,43,63,68.3,NA
+ISL,Island,Nord,Nordeuropa,31,Sigurdardottir I,Sam,2009-02-01,2009-04-25,caretaker,27,63,42.9,NA
+ISL,Island,Nord,Nordeuropa,31,Sigurdardottir II,Sam,2009-04-25,2013-05-23,majority,34,63,54,NA
+ISL,Island,Nord,Nordeuropa,31,Gunnlaugsson,F,2013-05-23,2016-04-07,majority,38,63,60.3,NA
+ISL,Island,Nord,Nordeuropa,31,Johannsson,F,2016-04-07,2017-01-10,majority,38,63,60.3,NA
+ISL,Island,Nord,Nordeuropa,31,Benediktsson B,Sj,2017-01-10,2017-11-30,majority,32,63,50.8,NA
+ISL,Island,Nord,Nordeuropa,31,Jakobsdottir I,Graen,2017-11-30,2021-11-28,majority,35,63,55.6,NA
+ISL,Island,Nord,Nordeuropa,31,Jakobsdottir II,Graen,2021-11-28,2025-01-01,majority,37,63,58.7,NA
+ISL,Island,Nord,Nordeuropa,31,Frostadóttir,Samfylkingin+Viðreisn+Framsóknarflokkurinn,2025-01-01,2027-01-01,majority,36,63,57.1,NA

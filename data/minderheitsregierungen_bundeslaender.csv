@@ -1,0 +1,16 @@
+lbl,typ,start,end,mp,tolerierung,sitze,datum,label_y,seg_y,wiki_url
+SL,Informelle Tolerierung,1975.542,1977.167,Röder (CDU),FDP (informell),k.A.,07/1975-03/1977,0.65,0.18,https://de.wikipedia.org/wiki/Kabinett_R%C3%B6der_IV
+NDS,Informelle Tolerierung,1976.083,1977.042,Albrecht (CDU),FDP (informell),k.A.,02/1976-01/1977,-0.65,-0.18,https://de.wikipedia.org/wiki/Kabinett_Albrecht_I
+BE,Informelle Tolerierung,1981.458,1983.208,Weizsäcker (CDU),FDP (informell),k.A.,06/1981-03/1983,-0.65,0.18,https://de.wikipedia.org/wiki/Senat_Weizs%C3%A4cker
+HE,Übergang,1982.917,1984.417,Börner (SPD),Grüne (informell),k.A.,12/1982-06/1984,-1.05,-0.18,https://de.wikipedia.org/wiki/Kabinett_B%C3%B6rner_II
+HE,Vertragsparlamentarismus,1984.417,1985.917,Börner (SPD),Grüne (Vereinbarung),k.A.,06/1984-12/1985,1.35,0,https://de.wikipedia.org/wiki/Kabinett_B%C3%B6rner_III
+BE,Übergang,1990.833,1991.083,Momper (SPD),keine,k.A.,11/1990-01/1991,0.4,0,https://de.wikipedia.org/wiki/Senat_Momper
+BB,Informelle Tolerierung,1994.167,1994.75,Stolpe (SPD/FDP),PDS (informell),k.A.,03/1994-10/1994,-0.65,-0.18,https://de.wikipedia.org/wiki/Kabinett_Stolpe_I
+SA,Vertragsparlamentarismus,1994.5,1998.417,Höppner (SPD/Grüne),PDS,41/99,07/1994-05/1998,0.9,0.18,https://de.wikipedia.org/wiki/Kabinett_H%C3%B6ppner_I
+SA,Vertragsparlamentarismus,1998.417,2002.417,Höppner (SPD),PDS,47/116,05/1998-05/2002,1.35,0.18,https://de.wikipedia.org/wiki/Kabinett_H%C3%B6ppner_II
+BE,Informelle Tolerierung,2001.458,2002.042,Wowereit (SPD/Grüne),PDS (informell),67/150,06/2001-01/2002,-0.65,-0.18,https://de.wikipedia.org/wiki/Senat_Wowereit_I
+HE,Übergang,2008.25,2009.167,Koch (CDU),keine,k.A.,04/2008-02/2009,-0.65,0,https://de.wikipedia.org/wiki/Kabinett_Koch_II
+NRW,Informelle Tolerierung,2010.5,2012.417,Kraft (SPD/Grüne),Linke (Enthaltung),90/181,07/2010-06/2012,0.9,0,https://de.wikipedia.org/wiki/Kabinett_Kraft_I
+TH,Informelle Tolerierung,2020.167,2024.917,Ramelow (Linke/SPD/Grüne),CDU (Stabilitätsmech.),42/90,03/2020-12/2024,1.35,0,https://de.wikipedia.org/wiki/Kabinett_Ramelow_II
+TH,Wechselnde Mehrheiten,2024.917,2026,Voigt (CDU/BSW/SPD),Linke (Enthaltung),44/88,12/2024-lfd.,0.65,0.18,https://de.wikipedia.org/wiki/Kabinett_Voigt
+SN,Wechselnde Mehrheiten,2024.833,2026,Kretschmer (CDU/SPD),keine,51/120,11/2024-lfd.,-0.65,-0.18,https://de.wikipedia.org/wiki/Kabinett_Kretschmer_III
